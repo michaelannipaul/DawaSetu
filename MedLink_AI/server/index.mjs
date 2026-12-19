@@ -1266,8 +1266,9 @@ if (isMain) {
   loadStore()
     .then(() => {
       const server = createServer();
-      server.listen(PORT, '127.0.0.1', () => {
-        console.log(`\n  DawaSetu running at http://localhost:${PORT}`);
+      const HOST = process.env.HOST || '0.0.0.0';
+      server.listen(PORT, HOST, () => {
+        console.log(`\n  DawaSetu running at http://localhost:${PORT} (bound to ${HOST})`);
         console.log(`  Node ${process.version} · SSE live events active`);
         console.log(`  Persistence: ${getPersistenceInfo().mode}`);
         console.log(`  Gemini Vision OCR: ${process.env.GEMINI_API_KEY ? 'ENABLED' : 'Local uncertainty simulator (set GEMINI_API_KEY for live vision)'}\n`);
