@@ -1,0 +1,1929 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "contextMode": "day",
+    "seededAt": "2026-12-18T21:44:23.988Z",
+    "locality": {
+      "name": "Durgapur — Benachity & City Centre Belt",
+      "state": "West Bengal",
+      "pincode": "713213",
+      "patientAnchor": {
+        "lat": 23.5418,
+        "lng": 87.2912,
+        "label": "Benachity Ward 14 (Near Bhiringi More)"
+      },
+      "bounds": {
+        "minLat": 23.495,
+        "maxLat": 23.588,
+        "minLng": 87.235,
+        "maxLng": 87.358
+      },
+      "wards": [
+        {
+          "id": "W1",
+          "name": "Benachity Bazar",
+          "x": 38,
+          "y": 40
+        },
+        {
+          "id": "W2",
+          "name": "City Centre",
+          "x": 56,
+          "y": 58
+        },
+        {
+          "id": "W3",
+          "name": "Bidhannagar",
+          "x": 74,
+          "y": 46
+        },
+        {
+          "id": "W4",
+          "name": "Muchipara",
+          "x": 22,
+          "y": 60
+        },
+        {
+          "id": "W5",
+          "name": "Station Belt",
+          "x": 48,
+          "y": 78
+        },
+        {
+          "id": "W6",
+          "name": "Steel Township",
+          "x": 66,
+          "y": 24
+        },
+        {
+          "id": "W7",
+          "name": "A-Zone Hospital Rd",
+          "x": 82,
+          "y": 68
+        }
+      ]
+    }
+  },
+  "catalog": [
+    {
+      "sku": "CEF200-BR1",
+      "brandName": "Taxim-O 200",
+      "manufacturer": "Alkem Laboratories",
+      "tier": "branded",
+      "saltKey": "cefixime:200mg",
+      "composition": "Cefixime 200 mg",
+      "strength": "200 mg",
+      "dosageForm": "tablet",
+      "releaseProfile": "IR",
+      "isFDC": false,
+      "schedule": "H1",
+      "coldChain": false,
+      "packSize": "10 tablets/strip",
+      "unitLabel": "strip",
+      "mrp": 118.5,
+      "soundAlikes": [
+        "Taxim 200 (IV Cefotaxime)",
+        "Taxim-OZ (Cefixime + Ornidazole)"
+      ],
+      "therapeuticClass": "Cephalosporin Antibiotic",
+      "clinicalNote": "Schedule H1 antibiotic — requires valid prescription and pharmacist sign-off before dispensing."
+    },
+    {
+      "sku": "CEF200-JA1",
+      "brandName": "Jan Aushadhi Cefixime 200",
+      "manufacturer": "PMBI (Jan Aushadhi)",
+      "tier": "jan_aushadhi",
+      "saltKey": "cefixime:200mg",
+      "composition": "Cefixime 200 mg",
+      "strength": "200 mg",
+      "dosageForm": "tablet",
+      "releaseProfile": "IR",
+      "isFDC": false,
+      "schedule": "H1",
+      "coldChain": false,
+      "packSize": "10 tablets/strip",
+      "unitLabel": "strip",
+      "mrp": 39,
+      "soundAlikes": [],
+      "therapeuticClass": "Cephalosporin Antibiotic",
+      "clinicalNote": "Exact PMBJP salt-equivalent generic of Cefixime 200 mg IR. Pharmacist verification still required (Sch H1)."
+    },
+    {
+      "sku": "CEF200-GN1",
+      "brandName": "Cefix-200 Generic",
+      "manufacturer": "Cipla Generics",
+      "tier": "generic",
+      "saltKey": "cefixime:200mg",
+      "composition": "Cefixime 200 mg",
+      "strength": "200 mg",
+      "dosageForm": "tablet",
+      "releaseProfile": "IR",
+      "isFDC": false,
+      "schedule": "H1",
+      "coldChain": false,
+      "packSize": "10 tablets/strip",
+      "unitLabel": "strip",
+      "mrp": 68,
+      "soundAlikes": [],
+      "therapeuticClass": "Cephalosporin Antibiotic",
+      "clinicalNote": "Identical active salt, strength, and immediate-release profile."
+    },
+    {
+      "sku": "PANDSR-BR1",
+      "brandName": "Pan-D Capsule PR",
+      "manufacturer": "Alkem Laboratories",
+      "tier": "branded",
+      "saltKey": "domperidone:30mg+pantoprazole:40mg",
+      "composition": "Pantoprazole 40 mg + Domperidone 30 mg (SR)",
+      "strength": "40 mg + 30 mg",
+      "dosageForm": "capsule",
+      "releaseProfile": "DSR",
+      "isFDC": true,
+      "schedule": "H",
+      "coldChain": false,
+      "packSize": "15 capsules/strip",
+      "unitLabel": "strip",
+      "mrp": 210,
+      "soundAlikes": [
+        "Pan 40 (plain Pantoprazole)",
+        "Pantocid-D (IR Domperidone)"
+      ],
+      "therapeuticClass": "Gastro-protective FDC",
+      "clinicalNote": "Fixed-dose sustained-release capsule. Do NOT substitute with plain Pantoprazole or IR Domperidone."
+    },
+    {
+      "sku": "PANDSR-JA1",
+      "brandName": "Jan Aushadhi Pantoprazole-Domperidone SR",
+      "manufacturer": "PMBI (Jan Aushadhi)",
+      "tier": "jan_aushadhi",
+      "saltKey": "domperidone:30mg+pantoprazole:40mg",
+      "composition": "Pantoprazole 40 mg + Domperidone 30 mg (SR)",
+      "strength": "40 mg + 30 mg",
+      "dosageForm": "capsule",
+      "releaseProfile": "DSR",
+      "isFDC": true,
+      "schedule": "H",
+      "coldChain": false,
+      "packSize": "10 capsules/strip",
+      "unitLabel": "strip",
+      "mrp": 36,
+      "soundAlikes": [],
+      "therapeuticClass": "Gastro-protective FDC",
+      "clinicalNote": "Exact FDC salt match with sustained-release domperidone pellets."
+    },
+    {
+      "sku": "PAN40-IR1",
+      "brandName": "Pan 40 Tablet (Plain)",
+      "manufacturer": "Alkem Laboratories",
+      "tier": "branded",
+      "saltKey": "pantoprazole:40mg",
+      "composition": "Pantoprazole 40 mg (EC)",
+      "strength": "40 mg",
+      "dosageForm": "tablet",
+      "releaseProfile": "DR",
+      "isFDC": false,
+      "schedule": "H",
+      "coldChain": false,
+      "packSize": "15 tablets/strip",
+      "unitLabel": "strip",
+      "mrp": 155,
+      "soundAlikes": [
+        "Pan-D"
+      ],
+      "therapeuticClass": "PPI",
+      "clinicalNote": "Plain Pantoprazole — NOT equivalent to Pan-D FDC (missing Domperidone 30 mg SR)."
+    },
+    {
+      "sku": "PCM650-BR1",
+      "brandName": "Dolo 650",
+      "manufacturer": "Micro Labs",
+      "tier": "branded",
+      "saltKey": "paracetamol:650mg",
+      "composition": "Paracetamol 650 mg",
+      "strength": "650 mg",
+      "dosageForm": "tablet",
+      "releaseProfile": "IR",
+      "isFDC": false,
+      "schedule": "OTC",
+      "coldChain": false,
+      "packSize": "15 tablets/strip",
+      "unitLabel": "strip",
+      "mrp": 34,
+      "soundAlikes": [
+        "Dolonex (Piroxicam — painkiller)"
+      ],
+      "therapeuticClass": "Analgesic / Antipyretic",
+      "clinicalNote": "Over-the-counter antipyretic. Check sound-alike confusion with Dolonex (NSAID)."
+    },
+    {
+      "sku": "PCM650-JA1",
+      "brandName": "Jan Aushadhi Paracetamol 650",
+      "manufacturer": "PMBI (Jan Aushadhi)",
+      "tier": "jan_aushadhi",
+      "saltKey": "paracetamol:650mg",
+      "composition": "Paracetamol 650 mg",
+      "strength": "650 mg",
+      "dosageForm": "tablet",
+      "releaseProfile": "IR",
+      "isFDC": false,
+      "schedule": "OTC",
+      "coldChain": false,
+      "packSize": "10 tablets/strip",
+      "unitLabel": "strip",
+      "mrp": 14,
+      "soundAlikes": [],
+      "therapeuticClass": "Analgesic / Antipyretic",
+      "clinicalNote": "Exact salt equivalent OTC antipyretic at PMBJP ceiling price."
+    },
+    {
+      "sku": "TELAM-BR1",
+      "brandName": "Telma-AM",
+      "manufacturer": "Glenmark Pharma",
+      "tier": "branded",
+      "saltKey": "amlodipine:5mg+telmisartan:40mg",
+      "composition": "Telmisartan 40 mg + Amlodipine 5 mg",
+      "strength": "40 mg + 5 mg",
+      "dosageForm": "tablet",
+      "releaseProfile": "IR",
+      "isFDC": true,
+      "schedule": "H",
+      "coldChain": false,
+      "packSize": "15 tablets/strip",
+      "unitLabel": "strip",
+      "mrp": 298,
+      "soundAlikes": [
+        "Telma-H (Hydrochlorothiazide FDC)",
+        "Telma-40 (plain)"
+      ],
+      "therapeuticClass": "Antihypertensive FDC",
+      "clinicalNote": "High sound-alike risk with Telma-H (diuretic combination). Verify component salts carefully."
+    },
+    {
+      "sku": "TELAM-JA1",
+      "brandName": "Jan Aushadhi Telmisartan + Amlodipine",
+      "manufacturer": "PMBI (Jan Aushadhi)",
+      "tier": "jan_aushadhi",
+      "saltKey": "amlodipine:5mg+telmisartan:40mg",
+      "composition": "Telmisartan 40 mg + Amlodipine 5 mg",
+      "strength": "40 mg + 5 mg",
+      "dosageForm": "tablet",
+      "releaseProfile": "IR",
+      "isFDC": true,
+      "schedule": "H",
+      "coldChain": false,
+      "packSize": "10 tablets/strip",
+      "unitLabel": "strip",
+      "mrp": 48,
+      "soundAlikes": [],
+      "therapeuticClass": "Antihypertensive FDC",
+      "clinicalNote": "Exact FDC salt match. For chronic BP patients, confirm brand stability with pharmacist/prescriber."
+    },
+    {
+      "sku": "MET500SR-BR1",
+      "brandName": "Glycomet 500 SR",
+      "manufacturer": "USV Private Ltd",
+      "tier": "branded",
+      "saltKey": "metformin:500mg",
+      "composition": "Metformin Hydrochloride 500 mg (SR)",
+      "strength": "500 mg",
+      "dosageForm": "tablet",
+      "releaseProfile": "SR",
+      "isFDC": false,
+      "schedule": "H",
+      "coldChain": false,
+      "packSize": "20 tablets/strip",
+      "unitLabel": "strip",
+      "mrp": 52,
+      "soundAlikes": [
+        "Glycomet-GP 1 (adds Glimepiride!)",
+        "Glycomet 500 (IR)"
+      ],
+      "therapeuticClass": "Oral Antidiabetic",
+      "clinicalNote": "Sustained-Release (SR) locked. Do NOT substitute with Immediate-Release Metformin 500 or Glimepiride combos."
+    },
+    {
+      "sku": "MET500SR-JA1",
+      "brandName": "Jan Aushadhi Metformin 500 SR",
+      "manufacturer": "PMBI (Jan Aushadhi)",
+      "tier": "jan_aushadhi",
+      "saltKey": "metformin:500mg",
+      "composition": "Metformin Hydrochloride 500 mg (SR)",
+      "strength": "500 mg",
+      "dosageForm": "tablet",
+      "releaseProfile": "SR",
+      "isFDC": false,
+      "schedule": "H",
+      "coldChain": false,
+      "packSize": "10 tablets/strip",
+      "unitLabel": "strip",
+      "mrp": 15,
+      "soundAlikes": [],
+      "therapeuticClass": "Oral Antidiabetic",
+      "clinicalNote": "Exact sustained-release matrix equivalent."
+    },
+    {
+      "sku": "MET500IR-GN1",
+      "brandName": "Metformin 500 IR (Plain)",
+      "manufacturer": "Generic Lab",
+      "tier": "generic",
+      "saltKey": "metformin:500mg",
+      "composition": "Metformin Hydrochloride 500 mg (IR)",
+      "strength": "500 mg",
+      "dosageForm": "tablet",
+      "releaseProfile": "IR",
+      "isFDC": false,
+      "schedule": "H",
+      "coldChain": false,
+      "packSize": "10 tablets/strip",
+      "unitLabel": "strip",
+      "mrp": 11,
+      "soundAlikes": [],
+      "therapeuticClass": "Oral Antidiabetic",
+      "clinicalNote": "Release-profile mismatch vs SR (GI side-effect & dosing frequency risk). Automatically blocked by equivalence engine."
+    },
+    {
+      "sku": "INSGL-BR1",
+      "brandName": "Lantus SoloStar 100 IU/mL",
+      "manufacturer": "Sanofi India",
+      "tier": "branded",
+      "saltKey": "insulin glargine:100iu/ml",
+      "composition": "Insulin Glargine 100 IU/mL (3 mL pen)",
+      "strength": "100 IU/mL",
+      "dosageForm": "injection",
+      "releaseProfile": "LA",
+      "isFDC": false,
+      "schedule": "H",
+      "coldChain": true,
+      "tempRange": "2–8°C",
+      "packSize": "1 prefilled pen (3 mL)",
+      "unitLabel": "pen",
+      "mrp": 865,
+      "soundAlikes": [
+        "Lantus vs Apidra (rapid-acting!)"
+      ],
+      "therapeuticClass": "Long-Acting Basal Insulin",
+      "clinicalNote": "STRICT COLD-CHAIN (2–8°C). Verify insulated ice-pack custody and unbroken seal at redemption."
+    },
+    {
+      "sku": "INSGL-GN1",
+      "brandName": "Basalog One 100 IU/mL",
+      "manufacturer": "Biocon Biologics",
+      "tier": "generic",
+      "saltKey": "insulin glargine:100iu/ml",
+      "composition": "Insulin Glargine 100 IU/mL (3 mL pen)",
+      "strength": "100 IU/mL",
+      "dosageForm": "injection",
+      "releaseProfile": "LA",
+      "isFDC": false,
+      "schedule": "H",
+      "coldChain": true,
+      "tempRange": "2–8°C",
+      "packSize": "1 prefilled pen (3 mL)",
+      "unitLabel": "pen",
+      "mrp": 615,
+      "soundAlikes": [],
+      "therapeuticClass": "Long-Acting Basal Insulin",
+      "clinicalNote": "Biosimilar Insulin Glargine. Requires explicit pharmacist/doctor confirmation before switching biologic brands."
+    },
+    {
+      "sku": "ATOR10-BR1",
+      "brandName": "Atorva 10",
+      "manufacturer": "Zydus Cadila",
+      "tier": "branded",
+      "saltKey": "atorvastatin:10mg",
+      "composition": "Atorvastatin 10 mg",
+      "strength": "10 mg",
+      "dosageForm": "tablet",
+      "releaseProfile": "IR",
+      "isFDC": false,
+      "schedule": "H",
+      "coldChain": false,
+      "packSize": "15 tablets/strip",
+      "unitLabel": "strip",
+      "mrp": 109,
+      "soundAlikes": [
+        "Storvas",
+        "Atocor"
+      ],
+      "therapeuticClass": "Lipid-Lowering Statin",
+      "clinicalNote": "Standard statin. Safe salt-level generic & Jan Aushadhi switching."
+    },
+    {
+      "sku": "ATOR10-JA1",
+      "brandName": "Jan Aushadhi Atorvastatin 10",
+      "manufacturer": "PMBI (Jan Aushadhi)",
+      "tier": "jan_aushadhi",
+      "saltKey": "atorvastatin:10mg",
+      "composition": "Atorvastatin 10 mg",
+      "strength": "10 mg",
+      "dosageForm": "tablet",
+      "releaseProfile": "IR",
+      "isFDC": false,
+      "schedule": "H",
+      "coldChain": false,
+      "packSize": "10 tablets/strip",
+      "unitLabel": "strip",
+      "mrp": 16,
+      "soundAlikes": [],
+      "therapeuticClass": "Lipid-Lowering Statin",
+      "clinicalNote": "Exact active salt equivalent at PMBJP price."
+    },
+    {
+      "sku": "ALPZ025-BR1",
+      "brandName": "Alprax 0.25",
+      "manufacturer": "Torrent Pharma",
+      "tier": "branded",
+      "saltKey": "alprazolam:0.25mg",
+      "composition": "Alprazolam 0.25 mg",
+      "strength": "0.25 mg",
+      "dosageForm": "tablet",
+      "releaseProfile": "IR",
+      "isFDC": false,
+      "schedule": "H1",
+      "coldChain": false,
+      "packSize": "15 tablets/strip",
+      "unitLabel": "strip",
+      "mrp": 42,
+      "soundAlikes": [
+        "Alzolam 0.5 (double strength!)"
+      ],
+      "therapeuticClass": "Benzodiazepine (Controlled)",
+      "clinicalNote": "STRICT SCHEDULE H1 REGISTER: Physical prescription check + pharmacist ID & license sign-off mandatory."
+    },
+    {
+      "sku": "CLOP75-BR1",
+      "brandName": "Clopilet 75",
+      "manufacturer": "Sun Pharma",
+      "tier": "branded",
+      "saltKey": "clopidogrel:75mg",
+      "composition": "Clopidogrel 75 mg",
+      "strength": "75 mg",
+      "dosageForm": "tablet",
+      "releaseProfile": "IR",
+      "isFDC": false,
+      "schedule": "H",
+      "coldChain": false,
+      "packSize": "15 tablets/strip",
+      "unitLabel": "strip",
+      "mrp": 108,
+      "soundAlikes": [
+        "Clopilet-A (adds Aspirin)"
+      ],
+      "therapeuticClass": "Antiplatelet",
+      "clinicalNote": "Critical post-discharge cardiac therapy — never interrupt dosing."
+    },
+    {
+      "sku": "CLOP75-JA1",
+      "brandName": "Jan Aushadhi Clopidogrel 75",
+      "manufacturer": "PMBI (Jan Aushadhi)",
+      "tier": "jan_aushadhi",
+      "saltKey": "clopidogrel:75mg",
+      "composition": "Clopidogrel 75 mg",
+      "strength": "75 mg",
+      "dosageForm": "tablet",
+      "releaseProfile": "IR",
+      "isFDC": false,
+      "schedule": "H",
+      "coldChain": false,
+      "packSize": "10 tablets/strip",
+      "unitLabel": "strip",
+      "mrp": 22,
+      "soundAlikes": [],
+      "therapeuticClass": "Antiplatelet",
+      "clinicalNote": "Exact active salt equivalent. Confirm continuity with cardiologist if post-stent."
+    },
+    {
+      "sku": "PCMSYR-BR1",
+      "brandName": "Calpol 250 DS Suspension",
+      "manufacturer": "GSK India",
+      "tier": "branded",
+      "saltKey": "paracetamol:250mg/5ml",
+      "composition": "Paracetamol 250 mg / 5 mL Oral Suspension",
+      "strength": "250 mg/5mL",
+      "dosageForm": "syrup",
+      "releaseProfile": "IR",
+      "isFDC": false,
+      "schedule": "OTC",
+      "coldChain": false,
+      "packSize": "60 mL bottle",
+      "unitLabel": "bottle",
+      "mrp": 48,
+      "soundAlikes": [
+        "Calpol 120 (half strength!)"
+      ],
+      "therapeuticClass": "Pediatric Antipyretic",
+      "clinicalNote": "Verify 250 mg/5 mL DS strength vs 120 mg/5 mL standard pediatric bottle."
+    },
+    {
+      "sku": "ONDSYR-BR1",
+      "brandName": "Emeset Syrup",
+      "manufacturer": "Cipla Ltd",
+      "tier": "branded",
+      "saltKey": "ondansetron:2mg/5ml",
+      "composition": "Ondansetron 2 mg / 5 mL Oral Solution",
+      "strength": "2 mg/5mL",
+      "dosageForm": "syrup",
+      "releaseProfile": "IR",
+      "isFDC": false,
+      "schedule": "H",
+      "coldChain": false,
+      "packSize": "30 mL bottle",
+      "unitLabel": "bottle",
+      "mrp": 46.5,
+      "soundAlikes": [
+        "Ondem Syrup"
+      ],
+      "therapeuticClass": "Antiemetic",
+      "clinicalNote": "Prescription pediatric antiemetic (Schedule H)."
+    },
+    {
+      "sku": "CEFPODSYR-BR1",
+      "brandName": "Monocef-O 50 Dry Syrup",
+      "manufacturer": "Aristo Pharma",
+      "tier": "branded",
+      "saltKey": "cefpodoxime:50mg/5ml",
+      "composition": "Cefpodoxime Proxetil 50 mg / 5 mL",
+      "strength": "50 mg/5mL",
+      "dosageForm": "syrup",
+      "releaseProfile": "IR",
+      "isFDC": false,
+      "schedule": "H1",
+      "coldChain": false,
+      "packSize": "30 mL dry syrup",
+      "unitLabel": "bottle",
+      "mrp": 98,
+      "soundAlikes": [
+        "Monocef-O 100 (double strength!)"
+      ],
+      "therapeuticClass": "Pediatric Antibiotic",
+      "clinicalNote": "Rare late-night stock item in smaller wards — may require morning-open queue or regional hub."
+    }
+  ],
+  "pharmacies": [
+    {
+      "id": "PH-BEN-01",
+      "name": "Maity Medical Hall",
+      "type": "independent",
+      "owner": "Subrata Maity",
+      "licenseNo": "WB-DGP-R-21409",
+      "pharmacistName": "B. Pharm S. Maity",
+      "ward": "Benachity Bazar",
+      "address": "Shop 4, Bhiringi More, Benachity, Durgapur",
+      "phone": "+91 98321 44102",
+      "lat": 23.5435,
+      "lng": 87.2889,
+      "mapX": 39,
+      "mapY": 42,
+      "hours": "08:00–22:30",
+      "is24x7": false,
+      "openNow": true,
+      "hasColdChain": false,
+      "coldChainTempC": null,
+      "avgDiscountPct": 8,
+      "deliverySupported": true,
+      "customerRating": 4.6,
+      "reviewCount": 214,
+      "zeroAppChannel": "whatsapp",
+      "preferredLang": "bn-en",
+      "reliability": {
+        "holdsTotal": 142,
+        "holdsHonored": 136,
+        "avgReplySec": 46,
+        "batchAccuracyPct": 98.4,
+        "mrpViolations": 0,
+        "h1CompliancePct": 100,
+        "disputesOpen": 0
+      },
+      "inventory": {
+        "CEF200-BR1": {
+          "qty": 6,
+          "held": 1,
+          "batch": "ALX2604A",
+          "expiry": "2028-02",
+          "mrp": 118.5,
+          "lastVerified": "2026-12-18T21:26:23.988Z"
+        },
+        "CEF200-GN1": {
+          "qty": 4,
+          "held": 0,
+          "batch": "CPG2511B",
+          "expiry": "2027-09",
+          "mrp": 68,
+          "lastVerified": "2026-12-18T21:04:23.988Z"
+        },
+        "PANDSR-BR1": {
+          "qty": 5,
+          "held": 0,
+          "batch": "ALK2601P",
+          "expiry": "2027-11",
+          "mrp": 210,
+          "lastVerified": "2026-12-18T21:32:23.988Z"
+        },
+        "PCM650-BR1": {
+          "qty": 18,
+          "held": 1,
+          "batch": "MCL2606X",
+          "expiry": "2028-06",
+          "mrp": 34,
+          "lastVerified": "2026-12-18T21:35:23.988Z"
+        },
+        "TELAM-BR1": {
+          "qty": 1,
+          "held": 0,
+          "batch": "GLK2509T",
+          "expiry": "2027-08",
+          "mrp": 298,
+          "lastVerified": "2026-12-18T21:09:23.988Z"
+        },
+        "MET500SR-BR1": {
+          "qty": 9,
+          "held": 0,
+          "batch": "USV2603M",
+          "expiry": "2028-01",
+          "mrp": 52,
+          "lastVerified": "2026-12-18T21:20:23.988Z"
+        },
+        "ATOR10-BR1": {
+          "qty": 7,
+          "held": 0,
+          "batch": "ZYD2602Z",
+          "expiry": "2027-12",
+          "mrp": 109,
+          "lastVerified": "2026-12-18T21:14:23.988Z"
+        },
+        "PCMSYR-BR1": {
+          "qty": 4,
+          "held": 0,
+          "batch": "GSK2605S",
+          "expiry": "2027-10",
+          "mrp": 48,
+          "lastVerified": "2026-12-18T20:49:23.988Z"
+        },
+        "PAN40-IR1": {
+          "qty": 10,
+          "held": 0,
+          "batch": "ALK2602Q",
+          "expiry": "2028-03",
+          "mrp": 155,
+          "lastVerified": "2026-12-18T20:44:23.988Z"
+        },
+        "MET500IR-GN1": {
+          "qty": 12,
+          "held": 0,
+          "batch": "GNL2508R",
+          "expiry": "2027-07",
+          "mrp": 11,
+          "lastVerified": "2026-12-18T20:14:23.988Z"
+        }
+      }
+    },
+    {
+      "id": "PH-JA-01",
+      "name": "PMBJP Jan Aushadhi Kendra — Benachity",
+      "type": "jan_aushadhi",
+      "owner": "R. Chakraborty (Kendriya Franchise)",
+      "licenseNo": "PMBI-WB-0482",
+      "pharmacistName": "D. Pharm A. Ghosh",
+      "ward": "Benachity Bazar",
+      "address": "Opp. Benachity Post Office, Main Road",
+      "phone": "+91 94340 88211",
+      "lat": 23.5462,
+      "lng": 87.2951,
+      "mapX": 44,
+      "mapY": 36,
+      "hours": "08:30–20:30",
+      "is24x7": false,
+      "openNow": true,
+      "hasColdChain": false,
+      "coldChainTempC": null,
+      "avgDiscountPct": 5,
+      "deliverySupported": true,
+      "customerRating": 4.7,
+      "reviewCount": 389,
+      "zeroAppChannel": "web_link",
+      "preferredLang": "bn-hi",
+      "reliability": {
+        "holdsTotal": 198,
+        "holdsHonored": 189,
+        "avgReplySec": 68,
+        "batchAccuracyPct": 99.1,
+        "mrpViolations": 0,
+        "h1CompliancePct": 100,
+        "disputesOpen": 0
+      },
+      "inventory": {
+        "CEF200-JA1": {
+          "qty": 11,
+          "held": 0,
+          "batch": "PMB2605C",
+          "expiry": "2028-04",
+          "mrp": 39,
+          "lastVerified": "2026-12-18T21:22:23.988Z"
+        },
+        "PANDSR-JA1": {
+          "qty": 14,
+          "held": 0,
+          "batch": "PMB2604P",
+          "expiry": "2028-02",
+          "mrp": 36,
+          "lastVerified": "2026-12-18T21:29:23.988Z"
+        },
+        "PCM650-JA1": {
+          "qty": 30,
+          "held": 0,
+          "batch": "PMB2607D",
+          "expiry": "2028-07",
+          "mrp": 14,
+          "lastVerified": "2026-12-18T21:34:23.988Z"
+        },
+        "TELAM-JA1": {
+          "qty": 8,
+          "held": 0,
+          "batch": "PMB2603T",
+          "expiry": "2028-01",
+          "mrp": 48,
+          "lastVerified": "2026-12-18T21:17:23.988Z"
+        },
+        "MET500SR-JA1": {
+          "qty": 12,
+          "held": 0,
+          "batch": "PMB2606M",
+          "expiry": "2028-05",
+          "mrp": 15,
+          "lastVerified": "2026-12-18T21:24:23.988Z"
+        },
+        "ATOR10-JA1": {
+          "qty": 15,
+          "held": 0,
+          "batch": "PMB2602A",
+          "expiry": "2028-03",
+          "mrp": 16,
+          "lastVerified": "2026-12-18T21:25:23.988Z"
+        },
+        "CLOP75-JA1": {
+          "qty": 6,
+          "held": 0,
+          "batch": "PMB2601L",
+          "expiry": "2027-12",
+          "mrp": 22,
+          "lastVerified": "2026-12-18T21:06:23.988Z"
+        }
+      }
+    },
+    {
+      "id": "PH-BEN-02",
+      "name": "Saha Chemist & Druggist",
+      "type": "independent",
+      "owner": "Dipak Saha",
+      "licenseNo": "WB-DGP-R-19884",
+      "pharmacistName": "D. Pharm K. Saha",
+      "ward": "Benachity Bazar",
+      "address": "Nachan Road, Near Kali Bari",
+      "phone": "+91 98004 22190",
+      "lat": 23.5396,
+      "lng": 87.2852,
+      "mapX": 33,
+      "mapY": 48,
+      "hours": "08:00–22:00",
+      "is24x7": false,
+      "openNow": true,
+      "hasColdChain": true,
+      "coldChainTempC": 4.3,
+      "avgDiscountPct": 12,
+      "deliverySupported": true,
+      "customerRating": 4.4,
+      "reviewCount": 163,
+      "zeroAppChannel": "voice",
+      "preferredLang": "bn",
+      "reliability": {
+        "holdsTotal": 96,
+        "holdsHonored": 86,
+        "avgReplySec": 92,
+        "batchAccuracyPct": 95.8,
+        "mrpViolations": 0,
+        "h1CompliancePct": 98,
+        "disputesOpen": 1
+      },
+      "inventory": {
+        "PCM650-BR1": {
+          "qty": 10,
+          "held": 0,
+          "batch": "MCL2604Y",
+          "expiry": "2028-02",
+          "mrp": 34,
+          "lastVerified": "2026-12-18T21:00:23.988Z"
+        },
+        "TELAM-BR1": {
+          "qty": 6,
+          "held": 0,
+          "batch": "GLK2603U",
+          "expiry": "2028-01",
+          "mrp": 298,
+          "lastVerified": "2026-12-18T21:19:23.988Z"
+        },
+        "MET500SR-BR1": {
+          "qty": 5,
+          "held": 0,
+          "batch": "USV2601F",
+          "expiry": "2027-11",
+          "mrp": 52,
+          "lastVerified": "2026-12-18T20:54:23.988Z"
+        },
+        "INSGL-BR1": {
+          "qty": 2,
+          "held": 0,
+          "batch": "SNF2602I",
+          "expiry": "2027-08",
+          "mrp": 865,
+          "lastVerified": "2026-12-18T21:30:23.988Z"
+        },
+        "ATOR10-BR1": {
+          "qty": 4,
+          "held": 0,
+          "batch": "ZYD2510A",
+          "expiry": "2027-09",
+          "mrp": 109,
+          "lastVerified": "2026-12-18T20:42:23.988Z"
+        },
+        "CLOP75-BR1": {
+          "qty": 3,
+          "held": 0,
+          "batch": "SUN2601C",
+          "expiry": "2027-11",
+          "mrp": 108,
+          "lastVerified": "2026-12-18T21:08:23.988Z"
+        },
+        "ONDSYR-BR1": {
+          "qty": 2,
+          "held": 0,
+          "batch": "CIP2602E",
+          "expiry": "2027-10",
+          "mrp": 46.5,
+          "lastVerified": "2026-12-18T20:56:23.988Z"
+        }
+      }
+    },
+    {
+      "id": "PH-CC-01",
+      "name": "New Life Care Pharmacy (24×7)",
+      "type": "hospital_24x7",
+      "owner": "HealthBridge Regional Trust",
+      "licenseNo": "WB-DGP-24H-0041",
+      "pharmacistName": "B. Pharm P. Mukherjee",
+      "ward": "City Centre",
+      "address": "Opp. Mission Hospital Gate 2, City Centre",
+      "phone": "+91 94341 90011",
+      "lat": 23.5321,
+      "lng": 87.3095,
+      "mapX": 59,
+      "mapY": 60,
+      "hours": "Open 24 Hours",
+      "is24x7": true,
+      "openNow": true,
+      "hasColdChain": true,
+      "coldChainTempC": 3.8,
+      "avgDiscountPct": 6,
+      "deliverySupported": true,
+      "customerRating": 4.8,
+      "reviewCount": 512,
+      "zeroAppChannel": "web_link",
+      "preferredLang": "en-bn",
+      "reliability": {
+        "holdsTotal": 274,
+        "holdsHonored": 266,
+        "avgReplySec": 34,
+        "batchAccuracyPct": 99.4,
+        "mrpViolations": 0,
+        "h1CompliancePct": 100,
+        "disputesOpen": 0
+      },
+      "inventory": {
+        "CEF200-BR1": {
+          "qty": 12,
+          "held": 0,
+          "batch": "ALX2606H",
+          "expiry": "2028-05",
+          "mrp": 118.5,
+          "lastVerified": "2026-12-18T21:38:23.988Z"
+        },
+        "PANDSR-BR1": {
+          "qty": 9,
+          "held": 0,
+          "batch": "ALK2605P",
+          "expiry": "2028-04",
+          "mrp": 210,
+          "lastVerified": "2026-12-18T21:36:23.988Z"
+        },
+        "PCM650-BR1": {
+          "qty": 24,
+          "held": 0,
+          "batch": "MCL2607P",
+          "expiry": "2028-08",
+          "mrp": 34,
+          "lastVerified": "2026-12-18T21:39:23.988Z"
+        },
+        "TELAM-BR1": {
+          "qty": 8,
+          "held": 0,
+          "batch": "GLK2605T",
+          "expiry": "2028-05",
+          "mrp": 298,
+          "lastVerified": "2026-12-18T21:33:23.988Z"
+        },
+        "MET500SR-BR1": {
+          "qty": 14,
+          "held": 0,
+          "batch": "USV2605M",
+          "expiry": "2028-04",
+          "mrp": 52,
+          "lastVerified": "2026-12-18T21:32:23.988Z"
+        },
+        "INSGL-BR1": {
+          "qty": 5,
+          "held": 0,
+          "batch": "SNF2605L",
+          "expiry": "2028-01",
+          "mrp": 865,
+          "lastVerified": "2026-12-18T21:40:23.988Z"
+        },
+        "INSGL-GN1": {
+          "qty": 4,
+          "held": 0,
+          "batch": "BIO2604B",
+          "expiry": "2027-12",
+          "mrp": 615,
+          "lastVerified": "2026-12-18T21:28:23.988Z"
+        },
+        "ATOR10-BR1": {
+          "qty": 10,
+          "held": 0,
+          "batch": "ZYD2604A",
+          "expiry": "2028-03",
+          "mrp": 109,
+          "lastVerified": "2026-12-18T21:23:23.988Z"
+        },
+        "ALPZ025-BR1": {
+          "qty": 3,
+          "held": 0,
+          "batch": "TOR2603X",
+          "expiry": "2027-11",
+          "mrp": 42,
+          "lastVerified": "2026-12-18T21:25:23.988Z"
+        },
+        "CLOP75-BR1": {
+          "qty": 8,
+          "held": 0,
+          "batch": "SUN2604C",
+          "expiry": "2028-03",
+          "mrp": 108,
+          "lastVerified": "2026-12-18T21:27:23.988Z"
+        },
+        "PCMSYR-BR1": {
+          "qty": 6,
+          "held": 0,
+          "batch": "GSK2606C",
+          "expiry": "2028-01",
+          "mrp": 48,
+          "lastVerified": "2026-12-18T21:31:23.988Z"
+        },
+        "ONDSYR-BR1": {
+          "qty": 5,
+          "held": 0,
+          "batch": "CIP2605O",
+          "expiry": "2028-02",
+          "mrp": 46.5,
+          "lastVerified": "2026-12-18T21:30:23.988Z"
+        }
+      }
+    },
+    {
+      "id": "PH-JA-02",
+      "name": "PMBJP Jan Aushadhi Kendra — City Centre",
+      "type": "jan_aushadhi",
+      "owner": "N. Roy (Women SHG Managed)",
+      "licenseNo": "PMBI-WB-0719",
+      "pharmacistName": "B. Pharm M. Roy",
+      "ward": "City Centre",
+      "address": "Junction Plaza, Ground Floor, City Centre",
+      "phone": "+91 98327 11044",
+      "lat": 23.5356,
+      "lng": 87.3029,
+      "mapX": 52,
+      "mapY": 54,
+      "hours": "08:00–21:00",
+      "is24x7": false,
+      "openNow": true,
+      "hasColdChain": true,
+      "coldChainTempC": 5.1,
+      "avgDiscountPct": 4,
+      "deliverySupported": true,
+      "customerRating": 4.5,
+      "reviewCount": 228,
+      "zeroAppChannel": "whatsapp",
+      "preferredLang": "bn-hi",
+      "reliability": {
+        "holdsTotal": 118,
+        "holdsHonored": 112,
+        "avgReplySec": 74,
+        "batchAccuracyPct": 98.9,
+        "mrpViolations": 0,
+        "h1CompliancePct": 100,
+        "disputesOpen": 0
+      },
+      "inventory": {
+        "CEF200-JA1": {
+          "qty": 7,
+          "held": 0,
+          "batch": "PMB2604X",
+          "expiry": "2028-03",
+          "mrp": 39,
+          "lastVerified": "2026-12-18T21:13:23.988Z"
+        },
+        "PANDSR-JA1": {
+          "qty": 9,
+          "held": 0,
+          "batch": "PMB2605Y",
+          "expiry": "2028-05",
+          "mrp": 36,
+          "lastVerified": "2026-12-18T21:16:23.988Z"
+        },
+        "PCM650-JA1": {
+          "qty": 22,
+          "held": 0,
+          "batch": "PMB2606K",
+          "expiry": "2028-06",
+          "mrp": 14,
+          "lastVerified": "2026-12-18T21:25:23.988Z"
+        },
+        "INSGL-GN1": {
+          "qty": 2,
+          "held": 0,
+          "batch": "BIO2603J",
+          "expiry": "2027-11",
+          "mrp": 615,
+          "lastVerified": "2026-12-18T21:02:23.988Z"
+        },
+        "ATOR10-JA1": {
+          "qty": 10,
+          "held": 0,
+          "batch": "PMB2603S",
+          "expiry": "2028-02",
+          "mrp": 16,
+          "lastVerified": "2026-12-18T21:11:23.988Z"
+        }
+      }
+    },
+    {
+      "id": "PH-MUC-01",
+      "name": "Ghosh Brothers Medical Store",
+      "type": "independent",
+      "owner": "Pranab Ghosh",
+      "licenseNo": "WB-DGP-R-14722",
+      "pharmacistName": "D. Pharm P. Ghosh",
+      "ward": "Muchipara",
+      "address": "NH-19 Service Lane, Muchipara More",
+      "phone": "+91 97320 55418",
+      "lat": 23.5269,
+      "lng": 87.2698,
+      "mapX": 23,
+      "mapY": 62,
+      "hours": "07:30–22:00",
+      "is24x7": false,
+      "openNow": true,
+      "hasColdChain": false,
+      "coldChainTempC": null,
+      "avgDiscountPct": 14,
+      "deliverySupported": false,
+      "customerRating": 3.9,
+      "reviewCount": 74,
+      "zeroAppChannel": "voice",
+      "preferredLang": "bn",
+      "reliability": {
+        "holdsTotal": 64,
+        "holdsHonored": 48,
+        "avgReplySec": 175,
+        "batchAccuracyPct": 91.2,
+        "mrpViolations": 1,
+        "h1CompliancePct": 94,
+        "disputesOpen": 2
+      },
+      "inventory": {
+        "CEF200-BR1": {
+          "qty": 3,
+          "held": 0,
+          "batch": "ALX2501Z",
+          "expiry": "2026-11",
+          "mrp": 118.5,
+          "lastVerified": "2026-12-18T18:14:23.988Z"
+        },
+        "PANDSR-BR1": {
+          "qty": 4,
+          "held": 0,
+          "batch": "ALK2601L",
+          "expiry": "2027-09",
+          "mrp": 210,
+          "lastVerified": "2026-12-18T18:44:23.988Z"
+        },
+        "PCM650-BR1": {
+          "qty": 8,
+          "held": 0,
+          "batch": "MCL2602V",
+          "expiry": "2027-12",
+          "mrp": 34,
+          "lastVerified": "2026-12-18T19:24:23.988Z"
+        }
+      }
+    },
+    {
+      "id": "PH-BID-01",
+      "name": "Bidhannagar Care Chemists",
+      "type": "independent",
+      "owner": "Anirban Banerjee",
+      "licenseNo": "WB-DGP-R-25108",
+      "pharmacistName": "B. Pharm R. Das",
+      "ward": "Bidhannagar",
+      "address": "Sector 2A Market, Bidhannagar",
+      "phone": "+91 98324 77601",
+      "lat": 23.5411,
+      "lng": 87.3315,
+      "mapX": 74,
+      "mapY": 44,
+      "hours": "08:00–22:30",
+      "is24x7": false,
+      "openNow": true,
+      "hasColdChain": true,
+      "coldChainTempC": 4.6,
+      "avgDiscountPct": 10,
+      "deliverySupported": true,
+      "customerRating": 4.5,
+      "reviewCount": 141,
+      "zeroAppChannel": "whatsapp",
+      "preferredLang": "bn-en",
+      "reliability": {
+        "holdsTotal": 108,
+        "holdsHonored": 101,
+        "avgReplySec": 58,
+        "batchAccuracyPct": 97.9,
+        "mrpViolations": 0,
+        "h1CompliancePct": 99,
+        "disputesOpen": 0
+      },
+      "inventory": {
+        "PANDSR-BR1": {
+          "qty": 6,
+          "held": 0,
+          "batch": "ALK2604N",
+          "expiry": "2028-02",
+          "mrp": 210,
+          "lastVerified": "2026-12-18T21:18:23.988Z"
+        },
+        "TELAM-BR1": {
+          "qty": 5,
+          "held": 0,
+          "batch": "GLK2602B",
+          "expiry": "2028-01",
+          "mrp": 298,
+          "lastVerified": "2026-12-18T21:10:23.988Z"
+        },
+        "INSGL-BR1": {
+          "qty": 2,
+          "held": 0,
+          "batch": "SNF2604W",
+          "expiry": "2027-12",
+          "mrp": 865,
+          "lastVerified": "2026-12-18T21:24:23.988Z"
+        },
+        "CLOP75-BR1": {
+          "qty": 5,
+          "held": 0,
+          "batch": "SUN2603C",
+          "expiry": "2028-02",
+          "mrp": 108,
+          "lastVerified": "2026-12-18T21:12:23.988Z"
+        },
+        "ALPZ025-BR1": {
+          "qty": 2,
+          "held": 0,
+          "batch": "TOR2601R",
+          "expiry": "2027-10",
+          "mrp": 42,
+          "lastVerified": "2026-12-18T20:56:23.988Z"
+        },
+        "PCMSYR-BR1": {
+          "qty": 3,
+          "held": 0,
+          "batch": "GSK2603M",
+          "expiry": "2027-11",
+          "mrp": 48,
+          "lastVerified": "2026-12-18T21:03:23.988Z"
+        }
+      }
+    },
+    {
+      "id": "PH-HUB-01",
+      "name": "Durgapur Apollo-Gate Regional Hub (24×7)",
+      "type": "hospital_24x7",
+      "owner": "Durgapur Regional Drug Hub",
+      "licenseNo": "WB-DGP-HUB-0009",
+      "pharmacistName": "M. Pharm T. Sen",
+      "ward": "A-Zone Hospital Rd",
+      "address": "A-Zone Main Hospital Approach, 4.9 km East",
+      "phone": "+91 343 254 9910",
+      "lat": 23.5162,
+      "lng": 87.3472,
+      "mapX": 83,
+      "mapY": 70,
+      "hours": "Open 24 Hours (Emergency Hub)",
+      "is24x7": true,
+      "openNow": true,
+      "hasColdChain": true,
+      "coldChainTempC": 3.4,
+      "avgDiscountPct": 5,
+      "deliverySupported": true,
+      "customerRating": 4.9,
+      "reviewCount": 640,
+      "zeroAppChannel": "web_link",
+      "preferredLang": "en-bn-hi",
+      "reliability": {
+        "holdsTotal": 410,
+        "holdsHonored": 401,
+        "avgReplySec": 29,
+        "batchAccuracyPct": 99.6,
+        "mrpViolations": 0,
+        "h1CompliancePct": 100,
+        "disputesOpen": 0
+      },
+      "inventory": {
+        "CEF200-BR1": {
+          "qty": 18,
+          "held": 0,
+          "batch": "ALX2607A",
+          "expiry": "2028-07",
+          "mrp": 118.5,
+          "lastVerified": "2026-12-18T21:41:23.988Z"
+        },
+        "CEF200-JA1": {
+          "qty": 9,
+          "held": 0,
+          "batch": "PMB2606J",
+          "expiry": "2028-06",
+          "mrp": 39,
+          "lastVerified": "2026-12-18T21:35:23.988Z"
+        },
+        "PANDSR-BR1": {
+          "qty": 16,
+          "held": 0,
+          "batch": "ALK2606P",
+          "expiry": "2028-06",
+          "mrp": 210,
+          "lastVerified": "2026-12-18T21:39:23.988Z"
+        },
+        "PCM650-BR1": {
+          "qty": 40,
+          "held": 0,
+          "batch": "MCL2608Q",
+          "expiry": "2028-09",
+          "mrp": 34,
+          "lastVerified": "2026-12-18T21:41:23.988Z"
+        },
+        "TELAM-BR1": {
+          "qty": 14,
+          "held": 0,
+          "batch": "GLK2606T",
+          "expiry": "2028-07",
+          "mrp": 298,
+          "lastVerified": "2026-12-18T21:37:23.988Z"
+        },
+        "MET500SR-BR1": {
+          "qty": 20,
+          "held": 0,
+          "batch": "USV2606M",
+          "expiry": "2028-06",
+          "mrp": 52,
+          "lastVerified": "2026-12-18T21:36:23.988Z"
+        },
+        "INSGL-BR1": {
+          "qty": 9,
+          "held": 0,
+          "batch": "SNF2606G",
+          "expiry": "2028-03",
+          "mrp": 865,
+          "lastVerified": "2026-12-18T21:42:23.988Z"
+        },
+        "INSGL-GN1": {
+          "qty": 6,
+          "held": 0,
+          "batch": "BIO2605G",
+          "expiry": "2028-02",
+          "mrp": 615,
+          "lastVerified": "2026-12-18T21:38:23.988Z"
+        },
+        "ATOR10-BR1": {
+          "qty": 18,
+          "held": 0,
+          "batch": "ZYD2605Z",
+          "expiry": "2028-05",
+          "mrp": 109,
+          "lastVerified": "2026-12-18T21:32:23.988Z"
+        },
+        "ALPZ025-BR1": {
+          "qty": 6,
+          "held": 0,
+          "batch": "TOR2605A",
+          "expiry": "2028-01",
+          "mrp": 42,
+          "lastVerified": "2026-12-18T21:35:23.988Z"
+        },
+        "CLOP75-BR1": {
+          "qty": 15,
+          "held": 0,
+          "batch": "SUN2606C",
+          "expiry": "2028-06",
+          "mrp": 108,
+          "lastVerified": "2026-12-18T21:38:23.988Z"
+        },
+        "PCMSYR-BR1": {
+          "qty": 10,
+          "held": 0,
+          "batch": "GSK2607D",
+          "expiry": "2028-04",
+          "mrp": 48,
+          "lastVerified": "2026-12-18T21:36:23.988Z"
+        },
+        "ONDSYR-BR1": {
+          "qty": 8,
+          "held": 0,
+          "batch": "CIP2606O",
+          "expiry": "2028-03",
+          "mrp": 46.5,
+          "lastVerified": "2026-12-18T21:33:23.988Z"
+        }
+      }
+    },
+    {
+      "id": "PH-STN-01",
+      "name": "Station Road Janata Pharmacy",
+      "type": "independent",
+      "owner": "Harish Agarwal",
+      "licenseNo": "WB-DGP-R-17550",
+      "pharmacistName": "D. Pharm H. Agarwal",
+      "ward": "Station Belt",
+      "address": "Platform 1 Approach, Durgapur Station",
+      "phone": "+91 94340 12994",
+      "lat": 23.5048,
+      "lng": 87.2918,
+      "mapX": 48,
+      "mapY": 79,
+      "hours": "07:00–23:00",
+      "is24x7": false,
+      "openNow": true,
+      "hasColdChain": false,
+      "coldChainTempC": null,
+      "avgDiscountPct": 11,
+      "deliverySupported": true,
+      "customerRating": 4.3,
+      "reviewCount": 119,
+      "zeroAppChannel": "whatsapp",
+      "preferredLang": "hi-en",
+      "reliability": {
+        "holdsTotal": 88,
+        "holdsHonored": 81,
+        "avgReplySec": 79,
+        "batchAccuracyPct": 96.4,
+        "mrpViolations": 0,
+        "h1CompliancePct": 97,
+        "disputesOpen": 0
+      },
+      "inventory": {
+        "CEF200-BR1": {
+          "qty": 4,
+          "held": 0,
+          "batch": "ALX2602F",
+          "expiry": "2027-11",
+          "mrp": 118.5,
+          "lastVerified": "2026-12-18T20:56:23.988Z"
+        },
+        "PCM650-BR1": {
+          "qty": 14,
+          "held": 0,
+          "batch": "MCL2605P",
+          "expiry": "2028-04",
+          "mrp": 34,
+          "lastVerified": "2026-12-18T21:08:23.988Z"
+        },
+        "CLOP75-BR1": {
+          "qty": 4,
+          "held": 0,
+          "batch": "SUN2602K",
+          "expiry": "2027-12",
+          "mrp": 108,
+          "lastVerified": "2026-12-18T21:04:23.988Z"
+        },
+        "PCMSYR-BR1": {
+          "qty": 5,
+          "held": 0,
+          "batch": "GSK2604P",
+          "expiry": "2028-01",
+          "mrp": 48,
+          "lastVerified": "2026-12-18T20:52:23.988Z"
+        }
+      }
+    }
+  ],
+  "samplePrescriptions": [
+    {
+      "id": "RX-DEMO-01",
+      "title": "Handwritten Clinic Slip — Acute Fever & Infection",
+      "docType": "handwritten",
+      "qualityLabel": "Cursive handwriting · slight fold glare",
+      "clinicName": "Dr. S. Bhattacharya, MD (Benachity)",
+      "regNo": "WBMC-64128",
+      "patientAge": "42 yrs / M",
+      "dateLabel": "18 Dec 2026",
+      "pages": 1,
+      "rawNotes": "High fever 2 days, throat pain, acidity",
+      "items": [
+        {
+          "id": "IT-1",
+          "rawText": "Tab. Taxim-O 200  1-0-1 x 5 days",
+          "sku": "CEF200-BR1",
+          "requestedQty": 1,
+          "confidence": 0.64,
+          "uncertainty": "review",
+          "bbox": {
+            "page": 0,
+            "x": 58,
+            "y": 235,
+            "w": 660,
+            "h": 68
+          },
+          "flagReason": "Sound-alike risk: handwritten \"Taxim-O\" can be misread as \"Taxim\" (IV Cefotaxime) or \"Taxim-OZ\". Schedule H1 antibiotic requires pharmacist sign-off.",
+          "verified": false
+        },
+        {
+          "id": "IT-2",
+          "rawText": "Cap. Pan-D (DSR)  1-0-0 BBF x 10",
+          "sku": "PANDSR-BR1",
+          "requestedQty": 1,
+          "confidence": 0.78,
+          "uncertainty": "review",
+          "bbox": {
+            "page": 0,
+            "x": 58,
+            "y": 332,
+            "w": 630,
+            "h": 68
+          },
+          "flagReason": "Verify sustained-release FDC (Pan-D) vs plain Pan 40 — faded \"D\" stroke on fold line.",
+          "verified": false
+        },
+        {
+          "id": "IT-3",
+          "rawText": "Tab. Dolo 650  SOS fever (1 strip)",
+          "sku": "PCM650-BR1",
+          "requestedQty": 1,
+          "confidence": 0.94,
+          "uncertainty": "high",
+          "bbox": {
+            "page": 0,
+            "x": 58,
+            "y": 428,
+            "w": 600,
+            "h": 66
+          },
+          "flagReason": null,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "RX-DEMO-02",
+      "title": "Faded Thermal Print — Diabetes + Cold-Chain Insulin",
+      "docType": "thermal",
+      "qualityLabel": "Low-contrast thermal slip · cold-chain item",
+      "clinicName": "City Diabetic & Endocrine Clinic",
+      "regNo": "WBMC-51890",
+      "patientAge": "58 yrs / F",
+      "dateLabel": "18 Dec 2026",
+      "pages": 1,
+      "rawNotes": "HbA1c 8.4 — keep insulin refrigerated 2–8°C during transit",
+      "items": [
+        {
+          "id": "IT-1",
+          "rawText": "Inj. Lantus SoloStar 100 IU/mL — 1 pen",
+          "sku": "INSGL-BR1",
+          "requestedQty": 1,
+          "confidence": 0.72,
+          "uncertainty": "critical",
+          "bbox": {
+            "page": 0,
+            "x": 55,
+            "y": 242,
+            "w": 680,
+            "h": 72
+          },
+          "flagReason": "CRITICAL COLD-CHAIN (2–8°C): Faded print near strength. Confirm 100 IU/mL basal glargine (NOT rapid-acting Apidra) and insulated ice-pack.",
+          "verified": false
+        },
+        {
+          "id": "IT-2",
+          "rawText": "Tab. Glycomet 500 SR  1-0-1 PC (2 strips)",
+          "sku": "MET500SR-BR1",
+          "requestedQty": 2,
+          "confidence": 0.69,
+          "uncertainty": "review",
+          "bbox": {
+            "page": 0,
+            "x": 55,
+            "y": 344,
+            "w": 650,
+            "h": 68
+          },
+          "flagReason": "Ambiguous suffix: \"SR\" partially faded. Substituting IR Metformin or Glycomet-GP (adds Glimepiride) is clinically unsafe.",
+          "verified": false
+        },
+        {
+          "id": "IT-3",
+          "rawText": "Tab. Atorva 10  0-0-1 HS (1 strip)",
+          "sku": "ATOR10-BR1",
+          "requestedQty": 1,
+          "confidence": 0.91,
+          "uncertainty": "high",
+          "bbox": {
+            "page": 0,
+            "x": 55,
+            "y": 444,
+            "w": 580,
+            "h": 64
+          },
+          "flagReason": null,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "RX-DEMO-03",
+      "title": "Low-Light Phone Photo — BP + Cardiac Chronic",
+      "docType": "phone_photo",
+      "qualityLabel": "Shadowed tungsten lighting · slight skew",
+      "clinicName": "Dr. R. K. Nandi, Heart Care",
+      "regNo": "WBMC-49012",
+      "patientAge": "66 yrs / M",
+      "dateLabel": "17 Dec 2026",
+      "pages": 1,
+      "rawNotes": "Monthly refill — BP 148/92",
+      "items": [
+        {
+          "id": "IT-1",
+          "rawText": "Tab. Telma-AM (40/5)  1-0-0 (2 strips)",
+          "sku": "TELAM-BR1",
+          "requestedQty": 2,
+          "confidence": 0.61,
+          "uncertainty": "critical",
+          "bbox": {
+            "page": 0,
+            "x": 56,
+            "y": 240,
+            "w": 660,
+            "h": 72
+          },
+          "flagReason": "Low-light smudge over suffix: \"AM\" looks close to \"H\". Confirm Telmisartan+Amlodipine (NOT Telma-H diuretic).",
+          "verified": false
+        },
+        {
+          "id": "IT-2",
+          "rawText": "Tab. Clopilet 75  0-1-0 (1 strip)",
+          "sku": "CLOP75-BR1",
+          "requestedQty": 1,
+          "confidence": 0.88,
+          "uncertainty": "high",
+          "bbox": {
+            "page": 0,
+            "x": 56,
+            "y": 342,
+            "w": 590,
+            "h": 64
+          },
+          "flagReason": null,
+          "verified": true
+        },
+        {
+          "id": "IT-3",
+          "rawText": "Tab. Atorva 10  0-0-1 (1 strip)",
+          "sku": "ATOR10-BR1",
+          "requestedQty": 1,
+          "confidence": 0.92,
+          "uncertainty": "high",
+          "bbox": {
+            "page": 0,
+            "x": 56,
+            "y": 438,
+            "w": 560,
+            "h": 64
+          },
+          "flagReason": null,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "RX-DEMO-04",
+      "title": "Multi-Page Discharge PDF — Cardiac + Schedule H1",
+      "docType": "pdf",
+      "qualityLabel": "2-page digital discharge summary",
+      "clinicName": "Mission Hospital Durgapur — Ward C",
+      "regNo": "WBMC-33421",
+      "patientAge": "71 yrs / M",
+      "dateLabel": "18 Dec 2026",
+      "pages": 2,
+      "rawNotes": "Post-observation discharge medications (Page 2 lists controlled sedative)",
+      "items": [
+        {
+          "id": "IT-1",
+          "rawText": "Tab. Clopilet 75  0-1-0 (1 strip)",
+          "sku": "CLOP75-BR1",
+          "requestedQty": 1,
+          "confidence": 0.97,
+          "uncertainty": "high",
+          "bbox": {
+            "page": 0,
+            "x": 58,
+            "y": 248,
+            "w": 620,
+            "h": 62
+          },
+          "flagReason": null,
+          "verified": true
+        },
+        {
+          "id": "IT-2",
+          "rawText": "Tab. Pan-D  1-0-0 BBF (1 strip)",
+          "sku": "PANDSR-BR1",
+          "requestedQty": 1,
+          "confidence": 0.95,
+          "uncertainty": "high",
+          "bbox": {
+            "page": 0,
+            "x": 58,
+            "y": 342,
+            "w": 600,
+            "h": 62
+          },
+          "flagReason": null,
+          "verified": true
+        },
+        {
+          "id": "IT-3",
+          "rawText": "Tab. Alprax 0.25 mg  0-0-1 HS x 7 days",
+          "sku": "ALPZ025-BR1",
+          "requestedQty": 1,
+          "confidence": 0.89,
+          "uncertainty": "critical",
+          "bbox": {
+            "page": 1,
+            "x": 58,
+            "y": 260,
+            "w": 660,
+            "h": 68
+          },
+          "flagReason": "STRICT SCHEDULE H1 CONTROLLED DRUG (Page 2): Verify 0.25 mg (NOT 0.5 mg). Locked until licensed pharmacist signs H1 register.",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "RX-DEMO-05",
+      "title": "Late-Night Pediatric Fever Slip (Unmet Stock Demo)",
+      "docType": "handwritten",
+      "qualityLabel": "Urgent night OPD slip · triggers split / waitlist",
+      "clinicName": "Dr. M. Sengupta, Pediatrics",
+      "regNo": "WBMC-70215",
+      "patientAge": "4 yrs / F",
+      "dateLabel": "19 Dec 2026 (00:40 AM)",
+      "pages": 1,
+      "rawNotes": "Fever 102.4°F + vomiting — recommend Overnight Mode",
+      "items": [
+        {
+          "id": "IT-1",
+          "rawText": "Syp. Calpol 250 DS  5 mL q6h (1 bottle)",
+          "sku": "PCMSYR-BR1",
+          "requestedQty": 1,
+          "confidence": 0.86,
+          "uncertainty": "review",
+          "bbox": {
+            "page": 0,
+            "x": 58,
+            "y": 238,
+            "w": 640,
+            "h": 66
+          },
+          "flagReason": "Confirm 250 mg/5 mL DS strength (NOT 120 mg/5 mL regular).",
+          "verified": false
+        },
+        {
+          "id": "IT-2",
+          "rawText": "Syp. Emeset 2mg/5mL  3 mL SOS (1 bottle)",
+          "sku": "ONDSYR-BR1",
+          "requestedQty": 1,
+          "confidence": 0.82,
+          "uncertainty": "high",
+          "bbox": {
+            "page": 0,
+            "x": 58,
+            "y": 336,
+            "w": 620,
+            "h": 64
+          },
+          "flagReason": null,
+          "verified": true
+        },
+        {
+          "id": "IT-3",
+          "rawText": "Syp. Monocef-O 50 dry syrup  1 bottle",
+          "sku": "CEFPODSYR-BR1",
+          "requestedQty": 1,
+          "confidence": 0.67,
+          "uncertainty": "critical",
+          "bbox": {
+            "page": 0,
+            "x": 58,
+            "y": 432,
+            "w": 660,
+            "h": 68
+          },
+          "flagReason": "Rare local stock at night + Schedule H1 pediatric antibiotic. Verify 50 mg/5 mL (NOT 100 mg/5 mL).",
+          "verified": false
+        }
+      ]
+    }
+  ],
+  "tickets": [],
+  "pings": [],
+  "holds": [
+    {
+      "id": "HLD-DEMO-101",
+      "code": "DS-4821",
+      "pharmacyId": "PH-BEN-01",
+      "patientName": "S. Banerjee (Caregiver: A. Banerjee)",
+      "patientPhone": "+91 98301 ••••8",
+      "fulfillmentMode": "pickup",
+      "items": [
+        {
+          "sku": "PCM650-BR1",
+          "qty": 1,
+          "unitPrice": 31.28,
+          "mrp": 34,
+          "schedule": "OTC",
+          "coldChain": false,
+          "h1SignedBy": null
+        },
+        {
+          "sku": "CEF200-BR1",
+          "qty": 1,
+          "unitPrice": 109.02,
+          "mrp": 118.5,
+          "schedule": "H1",
+          "coldChain": false,
+          "h1SignedBy": null
+        }
+      ],
+      "pricing": {
+        "medicinesMrpTotal": 152.5,
+        "medicinesBilledTotal": 140.3,
+        "discountSavings": 12.2,
+        "deliveryFee": 0,
+        "coldChainFee": 0,
+        "convenienceFee": 0,
+        "grandTotal": 140.3
+      },
+      "status": "active",
+      "createdAt": "2026-12-18T21:40:23.988Z",
+      "expiresAt": "2026-12-18T22:05:23.988Z",
+      "ttlMinutes": 25,
+      "coldChainVerified": false,
+      "redemption": null
+    }
+  ],
+  "redemptions": [],
+  "waitlists": [
+    {
+      "id": "WL-101",
+      "type": "waitlist",
+      "sku": "CEFPODSYR-BR1",
+      "saltKey": "cefpodoxime:50mg/5ml",
+      "medicineLabel": "Monocef-O 50 Dry Syrup (Cefpodoxime 50 mg/5 mL)",
+      "ward": "Benachity Ward 14",
+      "patientName": "R. Sen (Parent)",
+      "patientPhone": "+91 98322 ••••4",
+      "requestedQty": 1,
+      "status": "waiting",
+      "createdAt": "2026-12-18T20:09:23.988Z",
+      "targetWindow": "First restock across Benachity / City Centre",
+      "notifiedPharmacyId": null,
+      "claimExpiresAt": null
+    },
+    {
+      "id": "WL-102",
+      "type": "morning_open",
+      "sku": "TELAM-JA1",
+      "saltKey": "amlodipine:5mg+telmisartan:40mg",
+      "medicineLabel": "Jan Aushadhi Telmisartan + Amlodipine",
+      "ward": "Benachity Ward 14",
+      "patientName": "K. Mukherjee (68 yrs)",
+      "patientPhone": "+91 94345 ••••1",
+      "requestedQty": 2,
+      "status": "waiting",
+      "createdAt": "2026-12-18T21:02:23.988Z",
+      "targetWindow": "Morning Shutter Open · 08:30 AM (PMBJP Benachity)",
+      "notifiedPharmacyId": "PH-JA-01",
+      "claimExpiresAt": null
+    },
+    {
+      "id": "WL-103",
+      "type": "refill",
+      "sku": "INSGL-BR1",
+      "saltKey": "insulin glargine:100iu/ml",
+      "medicineLabel": "Insulin Glargine 100 IU/mL Pen (2–8°C)",
+      "ward": "City Centre",
+      "patientName": "M. Chatterjee (58 yrs)",
+      "patientPhone": "+91 98001 ••••7",
+      "requestedQty": 1,
+      "status": "waiting",
+      "createdAt": "2026-12-18T01:44:23.988Z",
+      "targetWindow": "28-day chronic cycle · due in 3 days",
+      "notifiedPharmacyId": "PH-CC-01",
+      "claimExpiresAt": null
+    }
+  ],
+  "auditLog": [
+    {
+      "id": "AUD-SEED-05",
+      "timestamp": "2026-12-18T21:40:23.988Z",
+      "severity": "info",
+      "category": "hold",
+      "actor": "patient",
+      "pharmacyId": "PH-BEN-01",
+      "summary": "Active 25-min hold DS-4821 locked at Maity Medical Hall (1× Dolo 650, 1× Taxim-O 200).",
+      "details": {
+        "holdId": "HLD-DEMO-101",
+        "code": "DS-4821",
+        "scheduleGated": true
+      }
+    },
+    {
+      "id": "AUD-SEED-04",
+      "timestamp": "2026-12-18T21:16:23.988Z",
+      "severity": "warning",
+      "category": "mrp_guard",
+      "actor": "system",
+      "pharmacyId": "PH-MUC-01",
+      "summary": "MRP Integrity Block: Quote ₹40.00 rejected for Dolo 650 (statutory ceiling ₹34.00).",
+      "details": {
+        "sku": "PCM650-BR1",
+        "attempted": 40,
+        "ceiling": 34,
+        "excess": 6
+      }
+    },
+    {
+      "id": "AUD-SEED-03",
+      "timestamp": "2026-12-18T20:40:23.988Z",
+      "severity": "success",
+      "category": "redemption",
+      "actor": "pharmacist:PH-JA-01",
+      "pharmacyId": "PH-JA-01",
+      "summary": "Redeemed Jan Aushadhi prescription (PMB2606M, Exp 2028-05) — saved patient ₹174 vs branded MRP.",
+      "details": {
+        "savings": 174,
+        "batch": "PMB2606M",
+        "coldChain": false
+      }
+    },
+    {
+      "id": "AUD-SEED-02",
+      "timestamp": "2026-12-18T19:54:23.988Z",
+      "severity": "info",
+      "category": "expiry_release",
+      "actor": "system",
+      "pharmacyId": "PH-BEN-02",
+      "summary": "Auto-released unredeemed 20-min hold DS-4719 back to live stock (1× Lantus SoloStar).",
+      "details": {
+        "releasedQty": 1,
+        "sku": "INSGL-BR1"
+      }
+    },
+    {
+      "id": "AUD-SEED-01",
+      "timestamp": "2026-12-18T18:39:23.988Z",
+      "severity": "success",
+      "category": "verification",
+      "actor": "pharmacist:PH-CC-01",
+      "pharmacyId": "PH-CC-01",
+      "summary": "Schedule H1 verification completed for Alprax 0.25 mg with physical slip review.",
+      "details": {
+        "sku": "ALPZ025-BR1",
+        "registerEntry": "H1-2026-0912"
+      }
+    }
+  ]
+}

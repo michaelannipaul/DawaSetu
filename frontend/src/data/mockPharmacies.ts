@@ -1,0 +1,363 @@
+import type { Coordinates, MedicineItem, Pharmacy } from '../types/dawaSetu';
+
+/**
+ * Default center: Chinsurah / Hooghly, West Bengal (22.90, 88.39)
+ * Realistic Tier-2/3 locality cluster without quick-commerce dark stores.
+ */
+export const DEFAULT_USER_LOCATION: Coordinates = {
+  lat: 22.9012,
+  lng: 88.3915,
+};
+
+/** Simulated nearby DawaSetu Rider starting point (Chinsurah Clock Tower) */
+export const DEFAULT_RIDER_LOCATION: Coordinates = {
+  lat: 22.8948,
+  lng: 88.3982,
+};
+
+export const DAY_RADIUS_KM = 4;
+export const NIGHT_RADIUS_KM = 14;
+export const LATE_NIGHT_OPENING_FEE = 35;
+
+export const BIG_CITY_HUB_FALLBACK = {
+  city: 'Kolkata Metro Hub (Salt Lake / College St)',
+  distanceKm: 42,
+  etaLabel: '2.5 hr Regional Escalation',
+  phone: '+91 33 4090 2200',
+};
+
+export const MOCK_MEDICINES: MedicineItem[] = [
+  {
+    id: 'med-saridon',
+    brandName: 'Saridon Advance',
+    saltComposition: 'Paracetamol 500mg + Caffeine 65mg',
+    strength: '500mg / 65mg',
+    dosageForm: 'Tablet',
+    releaseProfile: 'IR',
+    mrp: 48,
+    isAvailable: false, // Out of stock locally to showcase Compound Alternative Card
+    scheduleTag: 'OTC',
+    alternativeIds: ['med-crocin-plus', 'med-jan-para-caf'],
+  },
+  {
+    id: 'med-crocin-plus',
+    brandName: 'Crocin Pain Relief',
+    saltComposition: 'Paracetamol 500mg + Caffeine 65mg',
+    strength: '500mg / 65mg',
+    dosageForm: 'Tablet',
+    releaseProfile: 'IR',
+    mrp: 42,
+    isAvailable: true,
+    scheduleTag: 'OTC',
+    alternativeIds: ['med-saridon', 'med-jan-para-caf'],
+  },
+  {
+    id: 'med-jan-para-caf',
+    brandName: 'PMBJP Paracetamol + Caffeine',
+    saltComposition: 'Paracetamol 500mg + Caffeine 65mg',
+    strength: '500mg / 65mg',
+    dosageForm: 'Tablet',
+    releaseProfile: 'IR',
+    mrp: 18,
+    isAvailable: true,
+    isJanAushadhi: true,
+    scheduleTag: 'OTC',
+    alternativeIds: ['med-saridon', 'med-crocin-plus'],
+  },
+  {
+    id: 'med-pan-d',
+    brandName: 'Pan-D Capsule',
+    saltComposition: 'Pantoprazole 40mg + Domperidone 30mg',
+    strength: '40mg / 30mg',
+    dosageForm: 'Capsule',
+    releaseProfile: 'DSR',
+    mrp: 215,
+    isAvailable: true,
+    scheduleTag: 'H',
+    alternativeIds: ['med-pantocid-dsr'],
+  },
+  {
+    id: 'med-pantocid-dsr',
+    brandName: 'Pantocid DSR',
+    saltComposition: 'Pantoprazole 40mg + Domperidone 30mg',
+    strength: '40mg / 30mg',
+    dosageForm: 'Capsule',
+    releaseProfile: 'DSR',
+    mrp: 196,
+    isAvailable: true,
+    scheduleTag: 'H',
+    alternativeIds: ['med-pan-d'],
+  },
+  {
+    id: 'med-augmentin-625',
+    brandName: 'Augmentin 625 Duo',
+    saltComposition: 'Amoxycillin 500mg + Clavulanic Acid 125mg',
+    strength: '625mg',
+    dosageForm: 'Tablet',
+    releaseProfile: 'IR',
+    mrp: 223,
+    isAvailable: true,
+    scheduleTag: 'H1',
+    alternativeIds: ['med-moxikind-cv'],
+  },
+  {
+    id: 'med-moxikind-cv',
+    brandName: 'Moxikind-CV 625',
+    saltComposition: 'Amoxycillin 500mg + Clavulanic Acid 125mg',
+    strength: '625mg',
+    dosageForm: 'Tablet',
+    releaseProfile: 'IR',
+    mrp: 168,
+    isAvailable: true,
+    scheduleTag: 'H1',
+    alternativeIds: ['med-augmentin-625'],
+  },
+  {
+    id: 'med-telma-am',
+    brandName: 'Telma-AM',
+    saltComposition: 'Telmisartan 40mg + Amlodipine 5mg',
+    strength: '40mg / 5mg',
+    dosageForm: 'Tablet',
+    releaseProfile: 'IR',
+    mrp: 285,
+    isAvailable: true,
+    scheduleTag: 'H',
+    alternativeIds: ['med-jan-telma-am'],
+  },
+  {
+    id: 'med-jan-telma-am',
+    brandName: 'PMBJP Telmisartan + Amlodipine',
+    saltComposition: 'Telmisartan 40mg + Amlodipine 5mg',
+    strength: '40mg / 5mg',
+    dosageForm: 'Tablet',
+    releaseProfile: 'IR',
+    mrp: 49,
+    isAvailable: true,
+    isJanAushadhi: true,
+    scheduleTag: 'H',
+    alternativeIds: ['med-telma-am'],
+  },
+  {
+    id: 'med-glycomet-sr',
+    brandName: 'Glycomet-GP 1 SR',
+    saltComposition: 'Glimepiride 1mg + Metformin 500mg',
+    strength: '1mg / 500mg',
+    dosageForm: 'Tablet',
+    releaseProfile: 'SR',
+    mrp: 142,
+    isAvailable: true,
+    scheduleTag: 'H',
+  },
+  {
+    id: 'med-azithral-500',
+    brandName: 'Azithral 500',
+    saltComposition: 'Azithromycin 500mg',
+    strength: '500mg',
+    dosageForm: 'Tablet',
+    releaseProfile: 'IR',
+    mrp: 132,
+    isAvailable: true,
+    scheduleTag: 'H1',
+  },
+  {
+    id: 'med-insulin-glargine',
+    brandName: 'Lantus SoloStar Pen',
+    saltComposition: 'Insulin Glargine 100 IU/mL',
+    strength: '100 IU/mL',
+    dosageForm: 'Injection',
+    mrp: 710,
+    isAvailable: true,
+    coldChain: true,
+    scheduleTag: 'H',
+  },
+  {
+    id: 'med-pediatric-nebulizer',
+    brandName: 'Budecort 0.5mg Respules (Rare Night Stock)',
+    saltComposition: 'Budesonide 0.5mg / 2mL',
+    strength: '0.5mg/2mL',
+    dosageForm: 'Inhaler',
+    mrp: 158,
+    isAvailable: false,
+    scheduleTag: 'H',
+  },
+];
+
+/**
+ * 5-Medicine Test Cart preset:
+ * Designed so Shop A (Chinsurah Medical Hall) holds 3 items (Pan-D, Augmentin 625, Azithral 500)
+ * and Shop B (Hooghly Jan Aushadhi & Care) holds the remaining 2 items (Telma-AM, Glycomet-GP 1 SR),
+ * demonstrating the 2-Shop Split Order flow in one click!
+ */
+export const TEST_CART_MEDICINE_IDS = [
+  'med-pan-d',
+  'med-augmentin-625',
+  'med-azithral-500',
+  'med-telma-am',
+  'med-glycomet-sr',
+];
+
+export const MOCK_PHARMACIES: Pharmacy[] = [
+  {
+    id: 'ph-chinsurah-med',
+    name: 'Chinsurah Medical Hall',
+    locality: 'Khadina More, Chinsurah',
+    address: '142 GT Road, Near Khadina More, Chinsurah, Hooghly 712101',
+    lat: 22.8984,
+    lng: 88.3872,
+    rating: 4.8,
+    reviewCount: 318,
+    discountPct: 12,
+    isOpenDay: true,
+    isOpen24x7: false,
+    coldChainReady: true,
+    phone: '+91 98301 44210',
+    reliabilityScore: 96,
+    stock: {
+      'med-pan-d': { medicineId: 'med-pan-d', qty: 18, reservedQty: 2, expiryMonthsLeft: 14 },
+      'med-augmentin-625': { medicineId: 'med-augmentin-625', qty: 12, reservedQty: 1, expiryMonthsLeft: 11 },
+      'med-azithral-500': { medicineId: 'med-azithral-500', qty: 9, reservedQty: 0, expiryMonthsLeft: 9 },
+      'med-crocin-plus': { medicineId: 'med-crocin-plus', qty: 24, reservedQty: 0, expiryMonthsLeft: 18 },
+      'med-pantocid-dsr': { medicineId: 'med-pantocid-dsr', qty: 14, reservedQty: 0, expiryMonthsLeft: 15 },
+      'med-insulin-glargine': { medicineId: 'med-insulin-glargine', qty: 4, reservedQty: 0, expiryMonthsLeft: 8 },
+    },
+  },
+  {
+    id: 'ph-hooghly-janaushadhi',
+    name: 'Hooghly Jan Aushadhi & Care',
+    locality: 'Bandel Station Road',
+    address: 'Shop 4, Bandel Station Approach Rd, Hooghly 712123',
+    lat: 22.9182,
+    lng: 88.3794,
+    rating: 4.7,
+    reviewCount: 245,
+    discountPct: 10,
+    isOpenDay: true,
+    isOpen24x7: false,
+    isJanAushadhi: true,
+    coldChainReady: false,
+    phone: '+91 98302 11904',
+    reliabilityScore: 94,
+    stock: {
+      'med-telma-am': { medicineId: 'med-telma-am', qty: 15, reservedQty: 1, expiryMonthsLeft: 16 },
+      'med-glycomet-sr': { medicineId: 'med-glycomet-sr', qty: 20, reservedQty: 0, expiryMonthsLeft: 12 },
+      'med-jan-para-caf': { medicineId: 'med-jan-para-caf', qty: 40, reservedQty: 2, expiryMonthsLeft: 20 },
+      'med-jan-telma-am': { medicineId: 'med-jan-telma-am', qty: 32, reservedQty: 0, expiryMonthsLeft: 17 },
+      'med-moxikind-cv': { medicineId: 'med-moxikind-cv', qty: 16, reservedQty: 0, expiryMonthsLeft: 10 },
+    },
+  },
+  {
+    id: 'ph-imambara-24x7',
+    name: 'Imambara 24×7 Night Pharmacy',
+    locality: 'Hospital Gate, Chinsurah',
+    address: 'Opp. Hooghly District Hospital Gate 2, Chinsurah 712101',
+    lat: 22.8915,
+    lng: 88.4018,
+    rating: 4.9,
+    reviewCount: 512,
+    discountPct: 8,
+    isOpenDay: true,
+    isOpen24x7: true,
+    coldChainReady: true,
+    phone: '+91 98310 77889',
+    reliabilityScore: 98,
+    stock: {
+      'med-pan-d': { medicineId: 'med-pan-d', qty: 22, reservedQty: 3, expiryMonthsLeft: 13 },
+      'med-augmentin-625': { medicineId: 'med-augmentin-625', qty: 8, reservedQty: 1, expiryMonthsLeft: 7 },
+      'med-azithral-500': { medicineId: 'med-azithral-500', qty: 3, reservedQty: 0, expiryMonthsLeft: 4 },
+      'med-telma-am': { medicineId: 'med-telma-am', qty: 10, reservedQty: 0, expiryMonthsLeft: 15 },
+      'med-crocin-plus': { medicineId: 'med-crocin-plus', qty: 30, reservedQty: 0, expiryMonthsLeft: 19 },
+      'med-insulin-glargine': { medicineId: 'med-insulin-glargine', qty: 6, reservedQty: 1, expiryMonthsLeft: 11 },
+      // Note: deliberately missing med-glycomet-sr so 5/5 single shop is not trivially guaranteed,
+      // OR wait: let's make one 24x7 shop slightly farther (6.8km) have 5/5 or keep it realistic!
+    },
+  },
+  {
+    id: 'ph-chandannagar-apollo-partner',
+    name: 'Strand Road 24×7 Medico',
+    locality: 'Chandannagar Strand',
+    address: '28 Strand Road, Near Clock Tower, Chandannagar 712136',
+    lat: 22.8665,
+    lng: 88.3662, // ~4.6 km away — outside 4km Day radius, inside 14km Night radius!
+    rating: 4.6,
+    reviewCount: 189,
+    discountPct: 10,
+    isOpenDay: true,
+    isOpen24x7: true,
+    coldChainReady: true,
+    phone: '+91 98314 55320',
+    reliabilityScore: 92,
+    stock: {
+      'med-pan-d': { medicineId: 'med-pan-d', qty: 16, reservedQty: 0, expiryMonthsLeft: 14 },
+      'med-augmentin-625': { medicineId: 'med-augmentin-625', qty: 14, reservedQty: 0, expiryMonthsLeft: 12 },
+      'med-azithral-500': { medicineId: 'med-azithral-500', qty: 11, reservedQty: 0, expiryMonthsLeft: 11 },
+      'med-telma-am': { medicineId: 'med-telma-am', qty: 14, reservedQty: 0, expiryMonthsLeft: 16 },
+      'med-glycomet-sr': { medicineId: 'med-glycomet-sr', qty: 12, reservedQty: 0, expiryMonthsLeft: 10 },
+      'med-crocin-plus': { medicineId: 'med-crocin-plus', qty: 20, reservedQty: 0, expiryMonthsLeft: 16 },
+    },
+  },
+  {
+    id: 'ph-serampore-night-hub',
+    name: 'Ganges 24×7 Trauma & Meds',
+    locality: 'Serampore Battala',
+    address: '19 N.S. Avenue, Serampore, Hooghly 712201',
+    lat: 22.7524,
+    lng: 88.3412, // ~17.2 km away (edge/outside 14km) or let's place at 22.835, 88.352 (~8.4 km, inside 14km Night radius)
+    rating: 4.5,
+    reviewCount: 142,
+    discountPct: 5,
+    isOpenDay: true,
+    isOpen24x7: true,
+    coldChainReady: true,
+    phone: '+91 98318 90211',
+    reliabilityScore: 89,
+    stock: {
+      'med-glycomet-sr': { medicineId: 'med-glycomet-sr', qty: 9, reservedQty: 0, expiryMonthsLeft: 9 },
+      'med-insulin-glargine': { medicineId: 'med-insulin-glargine', qty: 5, reservedQty: 0, expiryMonthsLeft: 10 },
+      'med-moxikind-cv': { medicineId: 'med-moxikind-cv', qty: 12, reservedQty: 0, expiryMonthsLeft: 14 },
+    },
+  },
+  {
+    id: 'ph-pipulpati-chemist',
+    name: 'Pipulpati New Life Chemist',
+    locality: 'Pipulpati More, Chinsurah',
+    address: '77 Station Road, Pipulpati, Chinsurah 712103',
+    lat: 22.9058,
+    lng: 88.3976,
+    rating: 4.4,
+    reviewCount: 98,
+    discountPct: 15,
+    isOpenDay: true,
+    isOpen24x7: false,
+    coldChainReady: false,
+    phone: '+91 94331 20884',
+    reliabilityScore: 87,
+    stock: {
+      'med-pan-d': { medicineId: 'med-pan-d', qty: 2, reservedQty: 0, expiryMonthsLeft: 3 },
+      'med-crocin-plus': { medicineId: 'med-crocin-plus', qty: 18, reservedQty: 0, expiryMonthsLeft: 14 },
+      'med-moxikind-cv': { medicineId: 'med-moxikind-cv', qty: 8, reservedQty: 0, expiryMonthsLeft: 12 },
+    },
+  },
+  {
+    id: 'ph-mogra-closed',
+    name: 'Mogra Maa Tara Pharma',
+    locality: 'Mogra Bazaar',
+    address: '12 Mogra Station Rd, Hooghly 712148',
+    lat: 22.9812,
+    lng: 88.3821, // ~8.9 km away, closed at night and out of stock for demo
+    rating: 4.1,
+    reviewCount: 64,
+    discountPct: 8,
+    isOpenDay: false, // Temporarily closed / shutter down for demo
+    isOpen24x7: false,
+    coldChainReady: false,
+    phone: '+91 98309 66102',
+    reliabilityScore: 76,
+    stock: {},
+  },
+];
+
+// Adjust Serampore shop lat/lng to ~8.4 km so it falls cleanly inside the 14km Night Mode ring
+MOCK_PHARMACIES[4].lat = 22.8352;
+MOCK_PHARMACIES[4].lng = 88.3524;
+MOCK_PHARMACIES[4].locality = 'Baidyabati / Sheoraphuli Crossing';
+MOCK_PHARMACIES[4].address = '19 GT Road, Baidyabati Crossing, Hooghly 712222';
