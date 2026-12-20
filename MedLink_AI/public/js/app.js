@@ -199,29 +199,36 @@ function syncAuthGateChrome() {
   }
 
   if (gated && heroGateEl) {
-    renderHeroGate(heroGateEl, state, (user) => {
-      state.authUser = user;
-      sessionStorage.setItem('dawasetu_auth_user', JSON.stringify(user));
-      if (user.role === 'pharmacist') {
-        state.actingPharmacyId = user.pharmacyId || 'PH-BEN-01';
-        state.view = 'chemist';
-      } else if (user.role === 'delivery') {
-        state.view = 'rider';
-      } else if (user.role === 'admin') {
-        state.view = 'admin';
-      } else {
-        state.patientName = user.name;
-        state.view = 'patient';
-      }
-      syncAuthGateChrome();
-      applyModeChrome();
-      render();
-      if (user.role === 'patient' || user.role === 'delivery') {
-        requestLiveGps(true);
-      }
-      toast(`Welcome, ${user.name}!`, 'success');
-    });
+    const curLang = state.lang || 'en';
+    if (heroGateEl.dataset.mounted !== '1' || heroGateEl.dataset.renderedLang !== curLang) {
+      heroGateEl.dataset.mounted = '1';
+      heroGateEl.dataset.renderedLang = curLang;
+      renderHeroGate(heroGateEl, state, (user) => {
+        heroGateEl.dataset.mounted = '';
+        state.authUser = user;
+        sessionStorage.setItem('dawasetu_auth_user', JSON.stringify(user));
+        if (user.role === 'pharmacist') {
+          state.actingPharmacyId = user.pharmacyId || 'PH-BEN-01';
+          state.view = 'chemist';
+        } else if (user.role === 'delivery') {
+          state.view = 'rider';
+        } else if (user.role === 'admin') {
+          state.view = 'admin';
+        } else {
+          state.patientName = user.name;
+          state.view = 'patient';
+        }
+        syncAuthGateChrome();
+        applyModeChrome();
+        render();
+        if (user.role === 'patient' || user.role === 'delivery') {
+          requestLiveGps(true);
+        }
+        toast(`Welcome, ${user.name}!`, 'success');
+      });
+    }
   } else {
+    if (heroGateEl) heroGateEl.dataset.mounted = '';
     stopHeroAnimation();
   }
 }
@@ -1636,16 +1643,26 @@ function connectSSE() {
   try {
     const es = new EventSource('/api/events');
     const pill = document.getElementById('live-label');
+    let sseTimer = null;
+    const scheduleRefresh = () => {
+      if (!state.authUser) return;
+      const activeTag = document.activeElement?.tagName;
+      if (activeTag === 'INPUT' || activeTag === 'TEXTAREA' || activeTag === 'SELECT') return;
+      clearTimeout(sseTimer);
+      sseTimer = setTimeout(() => loadBootstrap(true), 300);
+    };
     es.addEventListener('connected', () => {
       if (pill) pill.textContent = 'Live';
     });
-    es.addEventListener('pings_updated', () => loadBootstrap(true));
+    es.addEventListener('pings_updated', scheduleRefresh);
     es.addEventListener('holds_expired', (e) => {
       const info = JSON.parse(e.data || '{}');
-      toast(`Auto-released ${info.count || 1} expired hold(s) back to stock.`, 'warning');
-      loadBootstrap(true);
+      if (state.authUser) {
+        toast(`Auto-released ${info.count || 1} expired hold(s) back to stock.`, 'warning');
+      }
+      scheduleRefresh();
     });
-    es.addEventListener('state_changed', () => loadBootstrap(true));
+    es.addEventListener('state_changed', scheduleRefresh);
     es.onerror = () => {
       if (pill) pill.textContent = 'Reconnecting…';
     };

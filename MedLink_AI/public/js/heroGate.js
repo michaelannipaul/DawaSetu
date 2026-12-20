@@ -269,27 +269,54 @@ const HERO_CSS = `
 .floo-signin.is-light .field input::placeholder{color:#94a3b8}
 .floo-signin .primary{position:relative;overflow:hidden;height:46px;margin-top:6px;border-radius:12px;border:none;background:linear-gradient(135deg,#0f766e,#0d9488);color:#fff;font-size:14.5px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;box-shadow:0 12px 28px -8px rgba(15,118,110,.7)}
 .floo-signin .primary::after{content:"";position:absolute;top:0;left:-50%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.22),transparent);transform:skewX(-20deg);animation:floo-sweep 3.8s ease-in-out infinite}
-@media (max-width: 680px){
-  .rch .nav .in{padding:0 14px}
+.rch .hero-highlights{display:none}
+@media (max-width: 768px){
+  .rch{min-height:100dvh;height:auto;overflow-x:hidden;overflow-y:auto;display:flex;flex-direction:column;padding-bottom:24px}
+  .rch .bg i{filter:none;opacity:.22;animation:none}
+  .rch .hbtn,.floo-signin .field{backdrop-filter:none}
+  .rch .nav{position:relative;height:auto;padding:12px 0}
+  .rch .nav .in{padding:0 14px;gap:8px}
   .rch .brand{font-size:17px}
-  .rch .hero{top:74px}
-  .rch h1{font-size:34px;margin-top:10px}
-  .rch .lead{font-size:13.5px;margin-top:10px}
-  .rch .ctas{margin-top:14px;gap:8px}
-  .rch .ctas .hbtn{height:40px;padding:0 14px;font-size:13.5px}
-  .rch .beacon{top:352px;width:48px;height:48px;margin-left:-24px}
-  .rch .compose{top:412px}
-  .rch .crowd{top:460px;height:300px}
+  .rch .acts{gap:6px}
+  .rch .mode-switch .mode-btn{padding:5px 8px;font-size:12px}
+  .rch .hbtn{height:40px;padding:0 12px;font-size:13px}
+  .rch .hero{position:relative;top:auto;left:auto;right:auto;padding:16px 16px 12px;z-index:6}
+  .rch .kick{font-size:10.5px;letter-spacing:.1em}
+  .rch h1{font-size:clamp(30px,8.6vw,42px);margin-top:10px;line-height:1.1}
+  .rch .lead{font-size:14px;margin-top:12px;line-height:1.55}
+  .rch .ctas{flex-direction:column;align-items:stretch;margin-top:18px;gap:10px;max-width:340px;margin-left:auto;margin-right:auto}
+  .rch .ctas .hbtn{height:48px;font-size:15px;border-radius:14px;width:100%}
+  .rch .hero-highlights{display:grid;grid-template-columns:1fr;gap:10px;margin:18px auto 0;max-width:360px;text-align:left}
+  .rch .hh-card{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.94);border:1px solid rgba(15,118,110,.16);box-shadow:0 8px 20px -10px rgba(15,23,42,.12)}
+  .rch .hh-ico{width:38px;height:38px;border-radius:10px;background:#e6f4f1;color:#0f766e;display:grid;place-items:center;font-size:18px;flex-shrink:0}
+  .rch .hh-title{font-size:13.5px;font-weight:700;color:#0f172a;line-height:1.25}
+  .rch .hh-sub{font-size:12px;color:#475569;margin-top:2px;line-height:1.35}
+  .rch .beacon,.rch .compose{display:none}
+  .rch .crowd{position:relative;top:auto;left:auto;right:auto;height:190px;margin-top:8px;overflow:hidden}
+  .rch .fx{display:none}
+  .floo-signin{overflow-y:auto;-webkit-overflow-scrolling:touch}
+  .floo-signin .rings .arc,.floo-signin .rings .wave{animation:none}
+  .floo-signin .rings{width:900px;height:900px;margin:-450px 0 0 -450px;opacity:.55}
   .floo-signin .top,.floo-signin .foot{padding:14px 16px;font-size:12px}
+  .floo-signin .col{padding:12px 16px 24px}
+  .floo-signin .role-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+  .floo-signin .role-grid .btn{min-height:42px;font-size:13px}
+  .floo-signin .field{height:48px}
+  .floo-signin .primary{height:48px;font-size:15px}
 }
 `;
 
 let animRaf = 0;
+let pointerMoveHandler = null;
 
 export function stopHeroAnimation() {
   if (animRaf) {
     cancelAnimationFrame(animRaf);
     animRaf = 0;
+  }
+  if (pointerMoveHandler) {
+    window.removeEventListener('pointermove', pointerMoveHandler);
+    pointerMoveHandler = null;
   }
 }
 
@@ -335,6 +362,29 @@ export function renderHeroGate(container, state, onAuthenticated) {
         <div class="ctas">
           <button type="button" class="hbtn pri" id="hero-cta-patient">${copy.cta1}</button>
           <button type="button" class="hbtn" id="hero-cta-pharma">${copy.cta2}</button>
+        </div>
+        <div class="hero-highlights">
+          <div class="hh-card">
+            <div class="hh-ico">📍</div>
+            <div>
+              <div class="hh-title">${lang === 'bn' ? 'লাইভ ওষুধের স্টক ও দাম' : lang === 'hi' ? 'लाइव दवा स्टॉक और कीमत' : 'Live Local Stock & MRP'}</div>
+              <div class="hh-sub">${lang === 'bn' ? 'কাছের দোকান ও জন ঔষধি বিকল্প দেখুন' : lang === 'hi' ? 'नज़दीकी केमिस्ट और जन औषधि विकल्प देखें' : 'Compare nearby chemists & Jan Aushadhi'}</div>
+            </div>
+          </div>
+          <div class="hh-card">
+            <div class="hh-ico">⏱️</div>
+            <div>
+              <div class="hh-title">${lang === 'bn' ? '৩০ মিনিটের QR বুকিং' : lang === 'hi' ? '30-मिनट QR स्टॉक लॉक' : '30-Minute QR Hold'}</div>
+              <div class="hh-sub">${lang === 'bn' ? 'দোকানে যাওয়ার আগেই ওষুধ রিজার্ভ করুন' : lang === 'hi' ? 'जाने से पहले अपनी दवा रिज़र्व करें' : 'Lock stock before you travel to the shop'}</div>
+            </div>
+          </div>
+          <div class="hh-card">
+            <div class="hh-ico">🛵</div>
+            <div>
+              <div class="hh-title">${lang === 'bn' ? '২৪×৭ রাইডার ও লাইভ GPS' : lang === 'hi' ? '24×7 राइडर और लाइव GPS' : '24×7 Rider & Live GPS'}</div>
+              <div class="hh-sub">${lang === 'bn' ? 'বাইক রাইডার কোথায় আছে লাইভ ট্র্যাক করুন' : lang === 'hi' ? 'अपने डिलीवरी राइडर को लाइव ट्रैक करें' : 'Track your medicine rider live on map'}</div>
+            </div>
+          </div>
         </div>
       </main>
 
@@ -393,7 +443,7 @@ export function renderHeroGate(container, state, onAuthenticated) {
           <h1 class="rise">${copy.modalTitle}</h1>
           <p class="sub rise">${copy.modalSub}</p>
 
-          <div class="rise" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:12px;">
+          <div class="rise role-grid" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:12px;">
             <button type="button" id="login-role-patient" class="btn btn-primary btn-sm">${copy.patTab}</button>
             <button type="button" id="login-role-pharma" class="btn btn-sm">${copy.phTab}</button>
             <button type="button" id="login-role-delivery" class="btn btn-sm">${copy.delivTab}</button>
@@ -496,18 +546,21 @@ export function renderHeroGate(container, state, onAuthenticated) {
     modal.style.display = 'flex';
   }
 
-  // Subtle pointer parallax on the orbital portal
-  let px = 0, py = 0, tx = 0, ty = 0;
-  window.addEventListener('pointermove', (e) => {
-    tx = (e.clientX / window.innerWidth) * 2 - 1;
-    ty = (e.clientY / window.innerHeight) * 2 - 1;
-    px += (tx - px) * 0.12;
-    py += (ty - py) * 0.12;
-    if (modal) {
-      modal.style.setProperty('--tx', `${px * -14}px`);
-      modal.style.setProperty('--ty', `${py * -10}px`);
-    }
-  });
+  // Subtle pointer parallax on the orbital portal (desktop only to prevent mobile flicker)
+  if (window.innerWidth > 768) {
+    let px = 0, py = 0, tx = 0, ty = 0;
+    pointerMoveHandler = (e) => {
+      tx = (e.clientX / window.innerWidth) * 2 - 1;
+      ty = (e.clientY / window.innerHeight) * 2 - 1;
+      px += (tx - px) * 0.12;
+      py += (ty - py) * 0.12;
+      if (modal) {
+        modal.style.setProperty('--tx', `${px * -14}px`);
+        modal.style.setProperty('--ty', `${py * -10}px`);
+      }
+    };
+    window.addEventListener('pointermove', pointerMoveHandler);
+  }
 
   document.getElementById('hero-open-login')?.addEventListener('click', () => openModal('patient'));
   document.getElementById('hero-cta-patient')?.addEventListener('click', () => openModal('patient'));
@@ -558,35 +611,40 @@ function startCrowdCanvas(root) {
   };
   const ease = (k) => (k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2);
 
+  const isMobile = window.innerWidth <= 768;
   const fx = $('.fx');
   const g = fx.getContext('2d');
-  const dpr = Math.min(devicePixelRatio || 1, 2);
+  const dpr = isMobile ? 1 : Math.min(devicePixelRatio || 1, 2);
   let W = root.clientWidth || window.innerWidth;
   let H = root.clientHeight || window.innerHeight;
   const size = () => {
     W = root.clientWidth || window.innerWidth;
     H = root.clientHeight || window.innerHeight;
-    fx.width = W * dpr;
-    fx.height = H * dpr;
-    g.setTransform(dpr, 0, 0, dpr, 0, 0);
+    if (!isMobile) {
+      fx.width = W * dpr;
+      fx.height = H * dpr;
+      g.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
   };
   size();
 
   const COL = 'rgb(15,118,110)';
   const al = (o) => `rgba(15,118,110,${o})`;
   const BY = 424;
-  const TOP = 520;
-  const BH = 350;
+  const TOP = isMobile ? 95 : 520;
+  const BH = isMobile ? 130 : 350;
 
   const crowd = $('.crowd');
   const P = [];
   const fade = (p) =>
-    `blur(${Math.max(0, (74 - p.t) * 0.045).toFixed(2)}px) contrast(${(0.36 + 0.3 * p.depth).toFixed(2)}) brightness(${(1 / (0.68 + 0.15 * p.depth)).toFixed(2)})`;
+    isMobile
+      ? `contrast(${(0.55 + 0.35 * p.depth).toFixed(2)})`
+      : `blur(${Math.max(0, (74 - p.t) * 0.045).toFixed(2)}px) contrast(${(0.36 + 0.3 * p.depth).toFixed(2)}) brightness(${(1 / (0.68 + 0.15 * p.depth)).toFixed(2)})`;
 
   function place(p, anywhere) {
     p.t = 31 + rnd() * 54;
     p.depth = (p.t - 31) / 54;
-    p.w = 146 + (p.t - 31.8) * 2.62;
+    p.w = isMobile ? 86 + (p.t - 31.8) * 1.15 : 146 + (p.t - 31.8) * 2.62;
     p.h = p.w * 1.35;
     p.dir = rnd() < 0.5 ? 1 : -1;
     p.speed = 108 / (12 + rnd() * 26);
@@ -605,7 +663,8 @@ function startCrowdCanvas(root) {
     p.img.style.transform = `scaleX(${p.dir})`;
   }
 
-  for (let i = 0; i < 38; i++) {
+  const peepCount = isMobile ? 10 : 38;
+  for (let i = 0; i < peepCount; i++) {
     const el = document.createElement('div');
     el.innerHTML =
       '<div class="pe"><div class="hp"><img alt="" draggable="false" decoding="async"><i class="ok"><svg viewBox="0 0 24 24"><path fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></div></div>';
@@ -766,10 +825,12 @@ function startCrowdCanvas(root) {
       p.pe.style.transform = `translate3d(${(p.px - p.w / 2).toFixed(1)}px,${(-p.h / 2 + p.bob).toFixed(1)}px,0) rotate(${(s * 0.7 * p.v).toFixed(2)}deg)`;
     }
 
-    if (now >= nextAt) start(now);
-    g.clearRect(0, 0, W, H);
+    if (!isMobile) {
+      if (now >= nextAt) start(now);
+      g.clearRect(0, 0, W, H);
+    }
 
-    for (const s of S) {
+    for (const s of (isMobile ? [] : S)) {
       if (!s.p) continue;
       const a = now - s.t0;
       const p = s.p;

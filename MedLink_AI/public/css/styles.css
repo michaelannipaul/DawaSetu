@@ -83,6 +83,11 @@ html[data-mode="emergency"] {
 
 *, *::before, *::after { box-sizing: border-box; }
 
+html, body {
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
 body {
   margin: 0;
   font-family: var(--font-sans);
@@ -1308,23 +1313,42 @@ html[data-mode="day"] .entry-heading p {
     border-left: none;
     border-right: none;
     border-bottom: none;
-    background: color-mix(in srgb, var(--bg-elevated) 96%, transparent);
-    backdrop-filter: blur(14px);
-    padding: 6px 4px calc(6px + env(safe-area-inset-bottom, 0px));
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 2px;
-    box-shadow: 0 -6px 20px rgba(15, 23, 42, 0.08);
+    background: var(--bg-elevated);
+    padding: 6px 8px calc(6px + env(safe-area-inset-bottom, 0px));
+    display: flex;
+    align-items: stretch;
+    justify-content: space-around;
+    gap: 4px;
+    box-shadow: 0 -6px 20px rgba(15, 23, 42, 0.1);
   }
   .nav-tab {
+    flex: 1 1 0;
+    min-width: 0;
     flex-direction: column;
     justify-content: center;
     gap: 3px;
-    padding: 6px 2px;
-    font-size: 10px;
+    padding: 7px 4px;
+    font-size: 11px;
+    font-weight: 600;
     line-height: 1.15;
     text-align: center;
-    white-space: normal;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    border-radius: 10px;
+  }
+  .topbar {
+    backdrop-filter: none;
+    background: var(--bg-elevated);
+  }
+  html[data-mode="day"] .card,
+  html[data-mode="day"] .entry-card,
+  .delivery-map-legend {
+    backdrop-filter: none;
+    background: #ffffff;
+  }
+  .patient-portal-beams .beams-svg {
+    display: none;
   }
   .nav-badge {
     position: absolute;
@@ -1341,10 +1365,13 @@ html[data-mode="day"] .entry-heading p {
 @media (max-width: 680px) {
   body { font-size: 15px; }
   .brand-sub { display: none; }
-  .btn, .mode-btn { min-height: 38px; }
-  .input, .select { min-height: 42px; font-size: 15px; }
+  .btn, .mode-btn { min-height: 40px; }
+  .input, .select { min-height: 44px; font-size: 15px; }
+  .card { padding: 14px; border-radius: 14px; }
   .entry-heading h1 { font-size: 26px; line-height: 1.2; }
   .entry-heading p { font-size: 14px; line-height: 1.55; }
+  .delivery-map-sticky { height: 320px !important; min-height: 280px !important; }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 }
 @media (max-width: 1060px) {
   .delivery-split-grid { grid-template-columns: 1fr; }
