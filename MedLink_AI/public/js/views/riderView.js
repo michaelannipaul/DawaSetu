@@ -3,11 +3,23 @@ import { buildOrderQrPayload, renderScannableQrSvg } from '../qrHelper.js';
 
 let riderLeafletMap = null;
 
+function getRiderJobs(state) {
+  const user = state.authUser;
+  const jobs = [...(state.deliveryJobs || [])].sort(
+    (a, b) => Number(b.createdAt || 0) - Number(a.createdAt || 0)
+  );
+  const myJobs = jobs.filter((j) => j.riderId === user?.id || !j.riderId);
+  const activeJob =
+    (state.selectedRiderJobId && myJobs.find((j) => j.id === state.selectedRiderJobId)) ||
+    myJobs.find((j) => j.status !== 'DELIVERED') ||
+    myJobs[0] ||
+    null;
+  return { myJobs, activeJob };
+}
+
 export function renderRiderView(state) {
   const user = state.authUser;
-  const jobs = state.deliveryJobs || [];
-  const myJobs = jobs.filter((j) => j.riderId === user?.id || !j.riderId);
-  const activeJob = myJobs.find((j) => j.status !== 'DELIVERED') || myJobs[0] || null;
+  const { myJobs, activeJob } = getRiderJobs(state);
 
   return `
     <div class="delivery-split-grid deliv-animate-in">
@@ -111,17 +123,20 @@ export function renderRiderView(state) {
         }
 
         ${
-          myJobs.length > 1
+          myJobs.length > 0
             ? `<section class="card">
-                <h3 style="margin:0 0 8px;font-size:13px;">All Assigned Trips (${myJobs.length})</h3>
+                <h3 style="margin:0 0 8px;font-size:13px;">Assigned Deliveries (${myJobs.length})</h3>
                 <div style="display:flex;flex-direction:column;gap:6px;">
                   ${myJobs
                     .map(
                       (j) => `
-                    <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:12px;">
-                      <div><strong>#${j.id}</strong> · ${j.shopName} → ${j.patientName}</div>
-                      <span class="badge">${j.status}</span>
-                    </div>`
+                    <button type="button" data-select-rider-job="${j.id}" style="width:100%;text-align:left;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 10px;border:1.5px solid ${activeJob?.id === j.id ? '#0f766e' : 'var(--border)'};background:${activeJob?.id === j.id ? '#f0fdfa' : 'var(--bg-elevated)'};border-radius:10px;font-size:12px;">
+                      <div style="min-width:0;">
+                        <div style="font-weight:700;color:#0f172a;">#${j.id} · ${j.shopName} → ${j.patientName}</div>
+                        <div style="font-size:11px;color:#475569;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${j.itemsSummary || 'Prescription order'} · ₹${j.totalPayable}</div>
+                      </div>
+                      <span class="badge ${j.status === 'DELIVERED' ? 'badge-ok' : 'badge-warn'}">${j.status.replace('_', ' ')}</span>
+                    </button>`
                     )
                     .join('')}
                 </div>
@@ -156,8 +171,7 @@ export function mountRiderMap(state) {
     riderLeafletMap = null;
   }
 
-  const jobs = state.deliveryJobs || [];
-  const activeJob = jobs.find((j) => j.status !== 'DELIVERED') || jobs[0] || null;
+  const { activeJob } = getRiderJobs(state);
   const center = activeJob
     ? [activeJob.riderLat, activeJob.riderLng]
     : [state.delivery.userLocation.lat, state.delivery.userLocation.lng];

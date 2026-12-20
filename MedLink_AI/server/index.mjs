@@ -299,28 +299,113 @@ export function createServer() {
       const store = getStore();
       store.deliveryJobs = store.deliveryJobs || [];
 
+const RIDER_FLEET = [
+  { id: 'rider-1', name: 'Bikram Das', phone: '9830511111', latOffset: -0.005, lngOffset: 0.005 },
+  { id: 'rider-2', name: 'Subhojit Roy', phone: '9830522222', latOffset: 0.004, lngOffset: -0.004 },
+  { id: 'rider-3', name: 'Tapan Ghosh', phone: '9830533333', latOffset: -0.003, lngOffset: -0.005 },
+];
+
+function pickLeastBusyRider(store) {
+  const activeCounts = new Map(RIDER_FLEET.map((r) => [r.id, 0]));
+  for (const job of store.deliveryJobs || []) {
+    if (job.status !== 'DELIVERED' && activeCounts.has(job.riderId)) {
+      activeCounts.set(job.riderId, activeCounts.get(job.riderId) + 1);
+    }
+  }
+  let chosen = RIDER_FLEET[0];
+  let minCount = Infinity;
+  for (const r of RIDER_FLEET) {
+    const c = activeCounts.get(r.id) ?? 0;
+    if (c < minCount) {
+      minCount = c;
+      chosen = r;
+    }
+  }
+  return chosen;
+}
+
+function ensureDeliveryJobForPharmaConfirm(store, { ticket, ping, pharmacy, quotedPrice }) {
+  const orderRef = ticket?.id || ping?.ticketId || ping?.id;
+  if (!orderRef || !pharmacy) return null;
+  const existing = (store.deliveryJobs || []).find(
+    (j) => j.ticketId === orderRef || j.holdCode === orderRef || j.id === orderRef
+  );
+  if (existing) return existing;
+
+  const isDelivery = ticket?.fulfillmentMode === 'delivery' || ping?.fulfillmentMode === 'delivery';
+  if (!isDelivery) return null;
+
+  const rider = pickLeastBusyRider(store);
+  const anchor = store.meta?.locality?.patientAnchor || { lat: 22.5415, lng: 88.3845 };
+  const items = ticket?.items || ping?.items || [];
+  const itemsSummary = items
+    .map((it) => `${it.brandName || it.rawText || it.sku} ×${it.requestedQty || it.qty || 1}`)
+    .join(', ');
+  const mrpSum = items.reduce(
+    (acc, it) => acc + Number(it.mrp || 0) * Number(it.requestedQty || it.qty || 1),
+    0
+  );
+  const totalPayable = Number((Number(quotedPrice || mrpSum) + 28).toFixed(2));
+  const job = {
+    id: generateId('DLV'),
+    holdCode: orderRef,
+    ticketId: orderRef,
+    shopId: pharmacy.id,
+    shopName: pharmacy.name,
+    shopAddress: pharmacy.address || pharmacy.ward || '',
+    shopLat: Number(pharmacy.lat || anchor.lat),
+    shopLng: Number(pharmacy.lng || anchor.lng),
+    patientName: ticket?.patientName || ping?.patientName || 'Patient',
+    patientLat: Number(ticket?.patientLat || anchor.lat),
+    patientLng: Number(ticket?.patientLng || anchor.lng),
+    riderId: rider.id,
+    riderName: rider.name,
+    riderPhone: rider.phone,
+    riderLat: Number(((pharmacy.lat || anchor.lat) + rider.latOffset).toFixed(5)),
+    riderLng: Number(((pharmacy.lng || anchor.lng) + rider.lngOffset).toFixed(5)),
+    itemsSummary,
+    totalPayable,
+    status: 'ASSIGNED',
+    createdAt: Date.now(),
+  };
+  store.deliveryJobs = store.deliveryJobs || [];
+  store.deliveryJobs.unshift(job);
+  appendAudit({
+    severity: 'info',
+    category: 'delivery',
+    actor: `chemist:${pharmacy.id}`,
+    pharmacyId: pharmacy.id,
+    summary: `Pharma confirmed ${orderRef} → Auto-assigned Rider ${rider.name} (${pharmacy.name} → ${job.patientName}, ₹${totalPayable}).`,
+  });
+  return job;
+}
+
       // --- Delivery Jobs & Live Rider GPS (synced across Patient, Rider, Pharmacist, Admin) ---
       if (method === 'GET' && pathname === '/api/deliveries') {
         return sendJson(res, 200, { jobs: store.deliveryJobs });
       }
       if (method === 'POST' && pathname === '/api/deliveries') {
-        const body = await readJsonBody(req);
+        const body = await readBody(req);
+        const anchor = store.meta?.locality?.patientAnchor || { lat: 22.5415, lng: 88.3845 };
+        const dynamicRider = body.riderId ? RIDER_FLEET.find((r) => r.id === body.riderId) : null;
+        const chosenRider = dynamicRider || pickLeastBusyRider(store);
         const job = {
           id: body.id || generateId('DLV'),
           holdCode: body.holdCode || body.id,
+          ticketId: body.ticketId || null,
           shopId: body.shopId,
           shopName: body.shopName,
           shopAddress: body.shopAddress || '',
-          shopLat: Number(body.shopLat || 23.5418),
-          shopLng: Number(body.shopLng || 87.2912),
+          shopLat: Number(body.shopLat || anchor.lat),
+          shopLng: Number(body.shopLng || anchor.lng),
           patientName: body.patientName || 'Patient',
-          patientLat: Number(body.patientLat || 23.5418),
-          patientLng: Number(body.patientLng || 87.2912),
-          riderId: body.riderId || 'rider-1',
-          riderName: body.riderName || 'Bikram Das',
-          riderPhone: body.riderPhone || '9830511111',
-          riderLat: Number(body.riderLat || 23.535),
-          riderLng: Number(body.riderLng || 87.302),
+          patientLat: Number(body.patientLat || anchor.lat),
+          patientLng: Number(body.patientLng || anchor.lng),
+          riderId: chosenRider.id,
+          riderName: body.riderName || chosenRider.name,
+          riderPhone: body.riderPhone || chosenRider.phone,
+          riderLat: Number(body.riderLat || (Number(body.shopLat || anchor.lat) + chosenRider.latOffset).toFixed(5)),
+          riderLng: Number(body.riderLng || (Number(body.shopLng || anchor.lng) + chosenRider.lngOffset).toFixed(5)),
           itemsSummary: body.itemsSummary || '',
           totalPayable: Number(body.totalPayable || 0),
           status: body.status || 'ASSIGNED',
@@ -342,7 +427,7 @@ export function createServer() {
       }
       if (method === 'PATCH' && pathname.startsWith('/api/deliveries/')) {
         const jobId = decodeURIComponent(pathname.replace('/api/deliveries/', ''));
-        const body = await readJsonBody(req);
+        const body = await readBody(req);
         const job = store.deliveryJobs.find((j) => j.id === jobId);
         if (!job) return sendJson(res, 404, { error: 'Delivery job not found' });
         if (body.status) job.status = body.status;
@@ -785,6 +870,15 @@ export function createServer() {
         ph.reliability.avgReplySec = Math.round(
           (ph.reliability.avgReplySec || 60) * 0.8 + Math.min(240, latencySec) * 0.2
         );
+        let assignedDelivery = null;
+        if (status === 'confirmed') {
+          assignedDelivery = ensureDeliveryJobForPharmaConfirm(store, {
+            ticket,
+            ping: linkedPing,
+            pharmacy: ph,
+            quotedPrice: body.quotedPrice,
+          });
+        }
         schedulePersist();
 
         appendAudit({
@@ -793,10 +887,10 @@ export function createServer() {
           actor: `chemist:${ph.id}`,
           pharmacyId: ph.id,
           summary: `${ph.name} responded "${status}" to ticket ${ticket.id} in ${latencySec}s${note ? ` — ${note}` : ''}.`,
-          details: { ticketId: ticket.id, status, latencySec },
+          details: { ticketId: ticket.id, status, latencySec, deliveryJobId: assignedDelivery?.id || null },
         });
         broadcast('state_changed', { reason: 'ticket_replied', ticketId: ticket.id });
-        return sendJson(res, 200, { ok: true, ticket, reply: ticket.pharmacyReplies[ph.id] });
+        return sendJson(res, 200, { ok: true, ticket, reply: ticket.pharmacyReplies[ph.id], deliveryJob: assignedDelivery });
       }
 
       // --- Pharmacy Live Inventory, Batch, Expiry, MRP & Cold-Chain Updates ---
@@ -1025,6 +1119,16 @@ export function createServer() {
         ph.reliability.avgReplySec = Math.round(
           (ph.reliability.avgReplySec || 60) * 0.78 + Math.min(240, latencySec) * 0.22
         );
+        let assignedDelivery = null;
+        if (status === 'confirmed') {
+          const linkedTicket = ping.ticketId ? store.tickets.find((t) => t.id === ping.ticketId) : null;
+          assignedDelivery = ensureDeliveryJobForPharmaConfirm(store, {
+            ticket: linkedTicket,
+            ping,
+            pharmacy: ph,
+            quotedPrice: body.quotedPrice,
+          });
+        }
         schedulePersist();
 
         appendAudit({

@@ -154,9 +154,18 @@ function saveDeliveryJobs(syncJob = null, isPatch = false) {
     api(url, {
       method: isPatch ? 'PATCH' : 'POST',
       body: JSON.stringify(syncJob),
-    }).catch(() => {
-      // non-fatal fallback
-    });
+    })
+      .then((res) => {
+        if (res?.job) {
+          const idx = state.deliveryJobs.findIndex((j) => j.id === res.job.id);
+          if (idx >= 0) state.deliveryJobs[idx] = res.job;
+          else state.deliveryJobs.unshift(res.job);
+          localStorage.setItem('dawasetu_deliveries_v1', JSON.stringify(state.deliveryJobs));
+        }
+      })
+      .catch((err) => {
+        console.warn('Delivery sync warning:', err?.message || err);
+      });
   }
 }
 
@@ -1527,6 +1536,13 @@ function bindViewEvents() {
       saveDeliveryJobs();
       render();
       toast('Sample delivery job assigned!', 'info');
+    });
+
+    rootEl.querySelectorAll('[data-select-rider-job]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.selectedRiderJobId = btn.getAttribute('data-select-rider-job');
+        render();
+      });
     });
 
     rootEl.querySelectorAll('[data-rider-step]').forEach((btn) => {
