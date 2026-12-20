@@ -1208,12 +1208,12 @@ function bindViewEvents() {
     });
 
     document.getElementById('deliv-reset-anchor')?.addEventListener('click', () => {
-      const anchor = state.data?.locality?.patientAnchor || { lat: 23.5418, lng: 87.2912 };
+      const anchor = state.data?.locality?.patientAnchor || { lat: 22.5415, lng: 88.3845 };
       deliv.userLocation = { lat: anchor.lat, lng: anchor.lng, source: 'anchor', accuracy: null };
       deliv.gpsStatus = 'idle';
       deliv.selectedRoute = null;
       render();
-      toast('Reset map to Durgapur demo locality.', 'info');
+      toast('Reset map to Topsia, Kolkata 700039.', 'info');
     });
 
     rootEl.querySelectorAll('[data-deliv-fulfill]').forEach((btn) => {

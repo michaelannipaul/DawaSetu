@@ -132,7 +132,7 @@ export function evaluateDeliveryGrid(state) {
   const cart = deliv.cart;
 
   // If user is far (>15 km) from seeded pharmacies, project pharmacies dynamically around their live GPS!
-  const anchor = state.data?.locality?.patientAnchor || { lat: 23.5418, lng: 87.2912 };
+  const anchor = state.data?.locality?.patientAnchor || { lat: 22.5415, lng: 88.3845 };
   const distFromSeed = haversineKm(userLoc, anchor);
   const pharmacies =
     distFromSeed > 15
@@ -960,7 +960,7 @@ export function mountDeliveryMap(state, callbacks) {
   });
 
   const posU = [deliv.userLocation.lat, deliv.userLocation.lng];
-  const anchor = state.data?.locality?.patientAnchor || { lat: 23.5418, lng: 87.2912 };
+  const anchor = state.data?.locality?.patientAnchor || { lat: 22.5415, lng: 88.3845 };
   const isRemoteGps = haversineKm(deliv.userLocation, anchor) > 15;
   const activeTrackingJob = (state.deliveryJobs || []).find((j) => j.status !== 'DELIVERED') || null;
   const activeRiderLoc = activeTrackingJob

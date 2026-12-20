@@ -2,64 +2,64 @@
   "meta": {
     "version": "1.0.0",
     "contextMode": "day",
-    "seededAt": "2026-12-18T21:44:23.988Z",
+    "seededAt": "2026-12-20T06:19:52.334Z",
     "locality": {
-      "name": "Durgapur — Benachity & City Centre Belt",
+      "name": "Topsia — Kolkata 700039",
       "state": "West Bengal",
-      "pincode": "713213",
+      "pincode": "700039",
       "patientAnchor": {
-        "lat": 23.5418,
-        "lng": 87.2912,
-        "label": "Benachity Ward 14 (Near Bhiringi More)"
+        "lat": 22.5415,
+        "lng": 88.3845,
+        "label": "Topsia Crossing (Kolkata 700039)"
       },
       "bounds": {
-        "minLat": 23.495,
-        "maxLat": 23.588,
-        "minLng": 87.235,
-        "maxLng": 87.358
+        "minLat": 22.52,
+        "maxLat": 22.565,
+        "minLng": 88.36,
+        "maxLng": 88.415
       },
       "wards": [
         {
           "id": "W1",
-          "name": "Benachity Bazar",
+          "name": "Topsia First Lane",
           "x": 38,
           "y": 40
         },
         {
           "id": "W2",
-          "name": "City Centre",
-          "x": 56,
-          "y": 58
+          "name": "G.J. Khan Road",
+          "x": 52,
+          "y": 52
         },
         {
           "id": "W3",
-          "name": "Bidhannagar",
-          "x": 74,
-          "y": 46
+          "name": "Topsia Road (Auto Stand)",
+          "x": 64,
+          "y": 44
         },
         {
           "id": "W4",
-          "name": "Muchipara",
-          "x": 22,
-          "y": 60
+          "name": "Uttar Panchanna Gram",
+          "x": 78,
+          "y": 62
         },
         {
           "id": "W5",
-          "name": "Station Belt",
-          "x": 48,
-          "y": 78
+          "name": "Picnic Garden",
+          "x": 46,
+          "y": 74
         },
         {
           "id": "W6",
-          "name": "Steel Township",
-          "x": 66,
-          "y": 24
+          "name": "Park Circus",
+          "x": 24,
+          "y": 36
         },
         {
           "id": "W7",
-          "name": "A-Zone Hospital Rd",
-          "x": 82,
-          "y": 68
+          "name": "EM Bypass · Science City",
+          "x": 84,
+          "y": 50
         }
       ]
     }
@@ -562,16 +562,16 @@
   "pharmacies": [
     {
       "id": "PH-BEN-01",
-      "name": "Maity Medical Hall",
+      "name": "Neezam Medical Hall",
       "type": "independent",
-      "owner": "Subrata Maity",
-      "licenseNo": "WB-DGP-R-21409",
-      "pharmacistName": "B. Pharm S. Maity",
-      "ward": "Benachity Bazar",
-      "address": "Shop 4, Bhiringi More, Benachity, Durgapur",
-      "phone": "+91 98321 44102",
-      "lat": 23.5435,
-      "lng": 87.2889,
+      "owner": "Md. Neezam",
+      "licenseNo": "WB-KOL-R-21409",
+      "pharmacistName": "B. Pharm M. Neezam",
+      "ward": "G.J. Khan Road, Topsia",
+      "address": "15B, G.J. Khan Road, Topsia, Kolkata 700039",
+      "phone": "+91 98302 11904",
+      "lat": 22.5408,
+      "lng": 88.3832,
       "mapX": 39,
       "mapY": 42,
       "hours": "08:00–22:30",
@@ -601,7 +601,7 @@
           "batch": "ALX2604A",
           "expiry": "2028-02",
           "mrp": 118.5,
-          "lastVerified": "2026-12-18T21:26:23.988Z"
+          "lastVerified": "2026-12-20T06:01:52.334Z"
         },
         "CEF200-GN1": {
           "qty": 4,
@@ -609,7 +609,7 @@
           "batch": "CPG2511B",
           "expiry": "2027-09",
           "mrp": 68,
-          "lastVerified": "2026-12-18T21:04:23.988Z"
+          "lastVerified": "2026-12-20T05:39:52.334Z"
         },
         "PANDSR-BR1": {
           "qty": 5,
@@ -617,7 +617,7 @@
           "batch": "ALK2601P",
           "expiry": "2027-11",
           "mrp": 210,
-          "lastVerified": "2026-12-18T21:32:23.988Z"
+          "lastVerified": "2026-12-20T06:07:52.334Z"
         },
         "PCM650-BR1": {
           "qty": 18,
@@ -625,7 +625,7 @@
           "batch": "MCL2606X",
           "expiry": "2028-06",
           "mrp": 34,
-          "lastVerified": "2026-12-18T21:35:23.988Z"
+          "lastVerified": "2026-12-20T06:10:52.334Z"
         },
         "TELAM-BR1": {
           "qty": 1,
@@ -633,7 +633,7 @@
           "batch": "GLK2509T",
           "expiry": "2027-08",
           "mrp": 298,
-          "lastVerified": "2026-12-18T21:09:23.988Z"
+          "lastVerified": "2026-12-20T05:44:52.334Z"
         },
         "MET500SR-BR1": {
           "qty": 9,
@@ -641,7 +641,7 @@
           "batch": "USV2603M",
           "expiry": "2028-01",
           "mrp": 52,
-          "lastVerified": "2026-12-18T21:20:23.988Z"
+          "lastVerified": "2026-12-20T05:55:52.334Z"
         },
         "ATOR10-BR1": {
           "qty": 7,
@@ -649,7 +649,7 @@
           "batch": "ZYD2602Z",
           "expiry": "2027-12",
           "mrp": 109,
-          "lastVerified": "2026-12-18T21:14:23.988Z"
+          "lastVerified": "2026-12-20T05:49:52.334Z"
         },
         "PCMSYR-BR1": {
           "qty": 4,
@@ -657,7 +657,7 @@
           "batch": "GSK2605S",
           "expiry": "2027-10",
           "mrp": 48,
-          "lastVerified": "2026-12-18T20:49:23.988Z"
+          "lastVerified": "2026-12-20T05:24:52.334Z"
         },
         "PAN40-IR1": {
           "qty": 10,
@@ -665,7 +665,7 @@
           "batch": "ALK2602Q",
           "expiry": "2028-03",
           "mrp": 155,
-          "lastVerified": "2026-12-18T20:44:23.988Z"
+          "lastVerified": "2026-12-20T05:19:52.334Z"
         },
         "MET500IR-GN1": {
           "qty": 12,
@@ -673,22 +673,22 @@
           "batch": "GNL2508R",
           "expiry": "2027-07",
           "mrp": 11,
-          "lastVerified": "2026-12-18T20:14:23.988Z"
+          "lastVerified": "2026-12-20T04:49:52.334Z"
         }
       }
     },
     {
       "id": "PH-JA-01",
-      "name": "PMBJP Jan Aushadhi Kendra — Benachity",
+      "name": "Royal Pharmacy",
       "type": "jan_aushadhi",
-      "owner": "R. Chakraborty (Kendriya Franchise)",
+      "owner": "Royal Medical Trust",
       "licenseNo": "PMBI-WB-0482",
-      "pharmacistName": "D. Pharm A. Ghosh",
-      "ward": "Benachity Bazar",
-      "address": "Opp. Benachity Post Office, Main Road",
-      "phone": "+91 94340 88211",
-      "lat": 23.5462,
-      "lng": 87.2951,
+      "pharmacistName": "D. Pharm R. Alam",
+      "ward": "Topsia First Lane",
+      "address": "9C, Topsia First Lane, Kolkata 700039",
+      "phone": "+91 98301 44210",
+      "lat": 22.5432,
+      "lng": 88.3818,
       "mapX": 44,
       "mapY": 36,
       "hours": "08:30–20:30",
@@ -718,7 +718,7 @@
           "batch": "PMB2605C",
           "expiry": "2028-04",
           "mrp": 39,
-          "lastVerified": "2026-12-18T21:22:23.988Z"
+          "lastVerified": "2026-12-20T05:57:52.334Z"
         },
         "PANDSR-JA1": {
           "qty": 14,
@@ -726,7 +726,7 @@
           "batch": "PMB2604P",
           "expiry": "2028-02",
           "mrp": 36,
-          "lastVerified": "2026-12-18T21:29:23.988Z"
+          "lastVerified": "2026-12-20T06:04:52.334Z"
         },
         "PCM650-JA1": {
           "qty": 30,
@@ -734,7 +734,7 @@
           "batch": "PMB2607D",
           "expiry": "2028-07",
           "mrp": 14,
-          "lastVerified": "2026-12-18T21:34:23.988Z"
+          "lastVerified": "2026-12-20T06:09:52.334Z"
         },
         "TELAM-JA1": {
           "qty": 8,
@@ -742,7 +742,7 @@
           "batch": "PMB2603T",
           "expiry": "2028-01",
           "mrp": 48,
-          "lastVerified": "2026-12-18T21:17:23.988Z"
+          "lastVerified": "2026-12-20T05:52:52.334Z"
         },
         "MET500SR-JA1": {
           "qty": 12,
@@ -750,7 +750,7 @@
           "batch": "PMB2606M",
           "expiry": "2028-05",
           "mrp": 15,
-          "lastVerified": "2026-12-18T21:24:23.988Z"
+          "lastVerified": "2026-12-20T05:59:52.334Z"
         },
         "ATOR10-JA1": {
           "qty": 15,
@@ -758,7 +758,7 @@
           "batch": "PMB2602A",
           "expiry": "2028-03",
           "mrp": 16,
-          "lastVerified": "2026-12-18T21:25:23.988Z"
+          "lastVerified": "2026-12-20T06:00:52.334Z"
         },
         "CLOP75-JA1": {
           "qty": 6,
@@ -766,22 +766,22 @@
           "batch": "PMB2601L",
           "expiry": "2027-12",
           "mrp": 22,
-          "lastVerified": "2026-12-18T21:06:23.988Z"
+          "lastVerified": "2026-12-20T05:41:52.334Z"
         }
       }
     },
     {
       "id": "PH-BEN-02",
-      "name": "Saha Chemist & Druggist",
+      "name": "Aman Blue Print",
       "type": "independent",
-      "owner": "Dipak Saha",
-      "licenseNo": "WB-DGP-R-19884",
-      "pharmacistName": "D. Pharm K. Saha",
-      "ward": "Benachity Bazar",
-      "address": "Nachan Road, Near Kali Bari",
-      "phone": "+91 98004 22190",
-      "lat": 23.5396,
-      "lng": 87.2852,
+      "owner": "Aman Ansari",
+      "licenseNo": "WB-KOL-R-19884",
+      "pharmacistName": "D. Pharm A. Ansari",
+      "ward": "Uttar Panchanna Gram",
+      "address": "36/1E/1D, Topsia Road, Uttar Panchanna Gram, Kolkata 700039",
+      "phone": "+91 98304 33560",
+      "lat": 22.5378,
+      "lng": 88.3935,
       "mapX": 33,
       "mapY": 48,
       "hours": "08:00–22:00",
@@ -811,7 +811,7 @@
           "batch": "MCL2604Y",
           "expiry": "2028-02",
           "mrp": 34,
-          "lastVerified": "2026-12-18T21:00:23.988Z"
+          "lastVerified": "2026-12-20T05:35:52.334Z"
         },
         "TELAM-BR1": {
           "qty": 6,
@@ -819,7 +819,7 @@
           "batch": "GLK2603U",
           "expiry": "2028-01",
           "mrp": 298,
-          "lastVerified": "2026-12-18T21:19:23.988Z"
+          "lastVerified": "2026-12-20T05:54:52.334Z"
         },
         "MET500SR-BR1": {
           "qty": 5,
@@ -827,7 +827,7 @@
           "batch": "USV2601F",
           "expiry": "2027-11",
           "mrp": 52,
-          "lastVerified": "2026-12-18T20:54:23.988Z"
+          "lastVerified": "2026-12-20T05:29:52.334Z"
         },
         "INSGL-BR1": {
           "qty": 2,
@@ -835,7 +835,7 @@
           "batch": "SNF2602I",
           "expiry": "2027-08",
           "mrp": 865,
-          "lastVerified": "2026-12-18T21:30:23.988Z"
+          "lastVerified": "2026-12-20T06:05:52.334Z"
         },
         "ATOR10-BR1": {
           "qty": 4,
@@ -843,7 +843,7 @@
           "batch": "ZYD2510A",
           "expiry": "2027-09",
           "mrp": 109,
-          "lastVerified": "2026-12-18T20:42:23.988Z"
+          "lastVerified": "2026-12-20T05:17:52.334Z"
         },
         "CLOP75-BR1": {
           "qty": 3,
@@ -851,7 +851,7 @@
           "batch": "SUN2601C",
           "expiry": "2027-11",
           "mrp": 108,
-          "lastVerified": "2026-12-18T21:08:23.988Z"
+          "lastVerified": "2026-12-20T05:43:52.334Z"
         },
         "ONDSYR-BR1": {
           "qty": 2,
@@ -859,22 +859,22 @@
           "batch": "CIP2602E",
           "expiry": "2027-10",
           "mrp": 46.5,
-          "lastVerified": "2026-12-18T20:56:23.988Z"
+          "lastVerified": "2026-12-20T05:31:52.334Z"
         }
       }
     },
     {
       "id": "PH-CC-01",
-      "name": "New Life Care Pharmacy (24×7)",
+      "name": "Al-Shifa Blueprint",
       "type": "hospital_24x7",
-      "owner": "HealthBridge Regional Trust",
-      "licenseNo": "WB-DGP-24H-0041",
-      "pharmacistName": "B. Pharm P. Mukherjee",
-      "ward": "City Centre",
-      "address": "Opp. Mission Hospital Gate 2, City Centre",
-      "phone": "+91 94341 90011",
-      "lat": 23.5321,
-      "lng": 87.3095,
+      "owner": "Al-Shifa Care Trust",
+      "licenseNo": "WB-KOL-24H-0041",
+      "pharmacistName": "B. Pharm S. Rahman",
+      "ward": "Topsia Road · Young Muslim Club",
+      "address": "61U, Topsia Road, near Young Muslim Club, Kolkata 700039",
+      "phone": "+91 98303 22450",
+      "lat": 22.5396,
+      "lng": 88.388,
       "mapX": 59,
       "mapY": 60,
       "hours": "Open 24 Hours",
@@ -904,7 +904,7 @@
           "batch": "ALX2606H",
           "expiry": "2028-05",
           "mrp": 118.5,
-          "lastVerified": "2026-12-18T21:38:23.988Z"
+          "lastVerified": "2026-12-20T06:13:52.334Z"
         },
         "PANDSR-BR1": {
           "qty": 9,
@@ -912,7 +912,7 @@
           "batch": "ALK2605P",
           "expiry": "2028-04",
           "mrp": 210,
-          "lastVerified": "2026-12-18T21:36:23.988Z"
+          "lastVerified": "2026-12-20T06:11:52.334Z"
         },
         "PCM650-BR1": {
           "qty": 24,
@@ -920,7 +920,7 @@
           "batch": "MCL2607P",
           "expiry": "2028-08",
           "mrp": 34,
-          "lastVerified": "2026-12-18T21:39:23.988Z"
+          "lastVerified": "2026-12-20T06:14:52.334Z"
         },
         "TELAM-BR1": {
           "qty": 8,
@@ -928,7 +928,7 @@
           "batch": "GLK2605T",
           "expiry": "2028-05",
           "mrp": 298,
-          "lastVerified": "2026-12-18T21:33:23.988Z"
+          "lastVerified": "2026-12-20T06:08:52.334Z"
         },
         "MET500SR-BR1": {
           "qty": 14,
@@ -936,7 +936,7 @@
           "batch": "USV2605M",
           "expiry": "2028-04",
           "mrp": 52,
-          "lastVerified": "2026-12-18T21:32:23.988Z"
+          "lastVerified": "2026-12-20T06:07:52.334Z"
         },
         "INSGL-BR1": {
           "qty": 5,
@@ -944,7 +944,7 @@
           "batch": "SNF2605L",
           "expiry": "2028-01",
           "mrp": 865,
-          "lastVerified": "2026-12-18T21:40:23.988Z"
+          "lastVerified": "2026-12-20T06:15:52.334Z"
         },
         "INSGL-GN1": {
           "qty": 4,
@@ -952,7 +952,7 @@
           "batch": "BIO2604B",
           "expiry": "2027-12",
           "mrp": 615,
-          "lastVerified": "2026-12-18T21:28:23.988Z"
+          "lastVerified": "2026-12-20T06:03:52.334Z"
         },
         "ATOR10-BR1": {
           "qty": 10,
@@ -960,7 +960,7 @@
           "batch": "ZYD2604A",
           "expiry": "2028-03",
           "mrp": 109,
-          "lastVerified": "2026-12-18T21:23:23.988Z"
+          "lastVerified": "2026-12-20T05:58:52.334Z"
         },
         "ALPZ025-BR1": {
           "qty": 3,
@@ -968,7 +968,7 @@
           "batch": "TOR2603X",
           "expiry": "2027-11",
           "mrp": 42,
-          "lastVerified": "2026-12-18T21:25:23.988Z"
+          "lastVerified": "2026-12-20T06:00:52.334Z"
         },
         "CLOP75-BR1": {
           "qty": 8,
@@ -976,7 +976,7 @@
           "batch": "SUN2604C",
           "expiry": "2028-03",
           "mrp": 108,
-          "lastVerified": "2026-12-18T21:27:23.988Z"
+          "lastVerified": "2026-12-20T06:02:52.334Z"
         },
         "PCMSYR-BR1": {
           "qty": 6,
@@ -984,7 +984,7 @@
           "batch": "GSK2606C",
           "expiry": "2028-01",
           "mrp": 48,
-          "lastVerified": "2026-12-18T21:31:23.988Z"
+          "lastVerified": "2026-12-20T06:06:52.334Z"
         },
         "ONDSYR-BR1": {
           "qty": 5,
@@ -992,22 +992,22 @@
           "batch": "CIP2605O",
           "expiry": "2028-02",
           "mrp": 46.5,
-          "lastVerified": "2026-12-18T21:30:23.988Z"
+          "lastVerified": "2026-12-20T06:05:52.334Z"
         }
       }
     },
     {
       "id": "PH-JA-02",
-      "name": "PMBJP Jan Aushadhi Kendra — City Centre",
+      "name": "PMBJP Jan Aushadhi Kendra — Picnic Garden",
       "type": "jan_aushadhi",
       "owner": "N. Roy (Women SHG Managed)",
       "licenseNo": "PMBI-WB-0719",
       "pharmacistName": "B. Pharm M. Roy",
-      "ward": "City Centre",
-      "address": "Junction Plaza, Ground Floor, City Centre",
+      "ward": "Picnic Garden",
+      "address": "Picnic Garden Rd, Near Tiljala, Kolkata 700039",
       "phone": "+91 98327 11044",
-      "lat": 23.5356,
-      "lng": 87.3029,
+      "lat": 22.5325,
+      "lng": 88.3822,
       "mapX": 52,
       "mapY": 54,
       "hours": "08:00–21:00",
@@ -1037,7 +1037,7 @@
           "batch": "PMB2604X",
           "expiry": "2028-03",
           "mrp": 39,
-          "lastVerified": "2026-12-18T21:13:23.988Z"
+          "lastVerified": "2026-12-20T05:48:52.334Z"
         },
         "PANDSR-JA1": {
           "qty": 9,
@@ -1045,7 +1045,7 @@
           "batch": "PMB2605Y",
           "expiry": "2028-05",
           "mrp": 36,
-          "lastVerified": "2026-12-18T21:16:23.988Z"
+          "lastVerified": "2026-12-20T05:51:52.334Z"
         },
         "PCM650-JA1": {
           "qty": 22,
@@ -1053,7 +1053,7 @@
           "batch": "PMB2606K",
           "expiry": "2028-06",
           "mrp": 14,
-          "lastVerified": "2026-12-18T21:25:23.988Z"
+          "lastVerified": "2026-12-20T06:00:52.334Z"
         },
         "INSGL-GN1": {
           "qty": 2,
@@ -1061,7 +1061,7 @@
           "batch": "BIO2603J",
           "expiry": "2027-11",
           "mrp": 615,
-          "lastVerified": "2026-12-18T21:02:23.988Z"
+          "lastVerified": "2026-12-20T05:37:52.334Z"
         },
         "ATOR10-JA1": {
           "qty": 10,
@@ -1069,22 +1069,22 @@
           "batch": "PMB2603S",
           "expiry": "2028-02",
           "mrp": 16,
-          "lastVerified": "2026-12-18T21:11:23.988Z"
+          "lastVerified": "2026-12-20T05:46:52.334Z"
         }
       }
     },
     {
       "id": "PH-MUC-01",
-      "name": "Ghosh Brothers Medical Store",
+      "name": "Park Circus Medical Store",
       "type": "independent",
       "owner": "Pranab Ghosh",
-      "licenseNo": "WB-DGP-R-14722",
+      "licenseNo": "WB-KOL-R-14722",
       "pharmacistName": "D. Pharm P. Ghosh",
-      "ward": "Muchipara",
-      "address": "NH-19 Service Lane, Muchipara More",
+      "ward": "Park Circus",
+      "address": "Suhrawardy Ave, Park Circus, Kolkata 700017",
       "phone": "+91 97320 55418",
-      "lat": 23.5269,
-      "lng": 87.2698,
+      "lat": 22.5438,
+      "lng": 88.3685,
       "mapX": 23,
       "mapY": 62,
       "hours": "07:30–22:00",
@@ -1114,7 +1114,7 @@
           "batch": "ALX2501Z",
           "expiry": "2026-11",
           "mrp": 118.5,
-          "lastVerified": "2026-12-18T18:14:23.988Z"
+          "lastVerified": "2026-12-20T02:49:52.334Z"
         },
         "PANDSR-BR1": {
           "qty": 4,
@@ -1122,7 +1122,7 @@
           "batch": "ALK2601L",
           "expiry": "2027-09",
           "mrp": 210,
-          "lastVerified": "2026-12-18T18:44:23.988Z"
+          "lastVerified": "2026-12-20T03:19:52.334Z"
         },
         "PCM650-BR1": {
           "qty": 8,
@@ -1130,22 +1130,22 @@
           "batch": "MCL2602V",
           "expiry": "2027-12",
           "mrp": 34,
-          "lastVerified": "2026-12-18T19:24:23.988Z"
+          "lastVerified": "2026-12-20T03:59:52.334Z"
         }
       }
     },
     {
       "id": "PH-BID-01",
-      "name": "Bidhannagar Care Chemists",
+      "name": "SPCURE Pharmacy",
       "type": "independent",
-      "owner": "Anirban Banerjee",
-      "licenseNo": "WB-DGP-R-25108",
-      "pharmacistName": "B. Pharm R. Das",
-      "ward": "Bidhannagar",
-      "address": "Sector 2A Market, Bidhannagar",
-      "phone": "+91 98324 77601",
-      "lat": 23.5411,
-      "lng": 87.3315,
+      "owner": "S. Parvez",
+      "licenseNo": "WB-KOL-R-25108",
+      "pharmacistName": "B. Pharm S. Parvez",
+      "ward": "Topsia Road · Jinn Masjid",
+      "address": "60/1, Topsia Road, opposite Jinn Masjid Auto Stand, Kolkata 700039",
+      "phone": "+91 98310 77889",
+      "lat": 22.5424,
+      "lng": 88.3865,
       "mapX": 74,
       "mapY": 44,
       "hours": "08:00–22:30",
@@ -1175,7 +1175,7 @@
           "batch": "ALK2604N",
           "expiry": "2028-02",
           "mrp": 210,
-          "lastVerified": "2026-12-18T21:18:23.988Z"
+          "lastVerified": "2026-12-20T05:53:52.334Z"
         },
         "TELAM-BR1": {
           "qty": 5,
@@ -1183,7 +1183,7 @@
           "batch": "GLK2602B",
           "expiry": "2028-01",
           "mrp": 298,
-          "lastVerified": "2026-12-18T21:10:23.988Z"
+          "lastVerified": "2026-12-20T05:45:52.334Z"
         },
         "INSGL-BR1": {
           "qty": 2,
@@ -1191,7 +1191,7 @@
           "batch": "SNF2604W",
           "expiry": "2027-12",
           "mrp": 865,
-          "lastVerified": "2026-12-18T21:24:23.988Z"
+          "lastVerified": "2026-12-20T05:59:52.334Z"
         },
         "CLOP75-BR1": {
           "qty": 5,
@@ -1199,7 +1199,7 @@
           "batch": "SUN2603C",
           "expiry": "2028-02",
           "mrp": 108,
-          "lastVerified": "2026-12-18T21:12:23.988Z"
+          "lastVerified": "2026-12-20T05:47:52.334Z"
         },
         "ALPZ025-BR1": {
           "qty": 2,
@@ -1207,7 +1207,7 @@
           "batch": "TOR2601R",
           "expiry": "2027-10",
           "mrp": 42,
-          "lastVerified": "2026-12-18T20:56:23.988Z"
+          "lastVerified": "2026-12-20T05:31:52.334Z"
         },
         "PCMSYR-BR1": {
           "qty": 3,
@@ -1215,22 +1215,22 @@
           "batch": "GSK2603M",
           "expiry": "2027-11",
           "mrp": 48,
-          "lastVerified": "2026-12-18T21:03:23.988Z"
+          "lastVerified": "2026-12-20T05:38:52.334Z"
         }
       }
     },
     {
       "id": "PH-HUB-01",
-      "name": "Durgapur Apollo-Gate Regional Hub (24×7)",
+      "name": "EM Bypass Regional Hub (24×7)",
       "type": "hospital_24x7",
-      "owner": "Durgapur Regional Drug Hub",
-      "licenseNo": "WB-DGP-HUB-0009",
+      "owner": "Kolkata East Regional Drug Hub",
+      "licenseNo": "WB-KOL-HUB-0009",
       "pharmacistName": "M. Pharm T. Sen",
-      "ward": "A-Zone Hospital Rd",
-      "address": "A-Zone Main Hospital Approach, 4.9 km East",
-      "phone": "+91 343 254 9910",
-      "lat": 23.5162,
-      "lng": 87.3472,
+      "ward": "EM Bypass · Science City",
+      "address": "EM Bypass Connector, Near Science City, Kolkata",
+      "phone": "+91 33 254 9910",
+      "lat": 22.5398,
+      "lng": 88.3995,
       "mapX": 83,
       "mapY": 70,
       "hours": "Open 24 Hours (Emergency Hub)",
@@ -1260,7 +1260,7 @@
           "batch": "ALX2607A",
           "expiry": "2028-07",
           "mrp": 118.5,
-          "lastVerified": "2026-12-18T21:41:23.988Z"
+          "lastVerified": "2026-12-20T06:16:52.334Z"
         },
         "CEF200-JA1": {
           "qty": 9,
@@ -1268,7 +1268,7 @@
           "batch": "PMB2606J",
           "expiry": "2028-06",
           "mrp": 39,
-          "lastVerified": "2026-12-18T21:35:23.988Z"
+          "lastVerified": "2026-12-20T06:10:52.334Z"
         },
         "PANDSR-BR1": {
           "qty": 16,
@@ -1276,7 +1276,7 @@
           "batch": "ALK2606P",
           "expiry": "2028-06",
           "mrp": 210,
-          "lastVerified": "2026-12-18T21:39:23.988Z"
+          "lastVerified": "2026-12-20T06:14:52.334Z"
         },
         "PCM650-BR1": {
           "qty": 40,
@@ -1284,7 +1284,7 @@
           "batch": "MCL2608Q",
           "expiry": "2028-09",
           "mrp": 34,
-          "lastVerified": "2026-12-18T21:41:23.988Z"
+          "lastVerified": "2026-12-20T06:16:52.334Z"
         },
         "TELAM-BR1": {
           "qty": 14,
@@ -1292,7 +1292,7 @@
           "batch": "GLK2606T",
           "expiry": "2028-07",
           "mrp": 298,
-          "lastVerified": "2026-12-18T21:37:23.988Z"
+          "lastVerified": "2026-12-20T06:12:52.334Z"
         },
         "MET500SR-BR1": {
           "qty": 20,
@@ -1300,7 +1300,7 @@
           "batch": "USV2606M",
           "expiry": "2028-06",
           "mrp": 52,
-          "lastVerified": "2026-12-18T21:36:23.988Z"
+          "lastVerified": "2026-12-20T06:11:52.334Z"
         },
         "INSGL-BR1": {
           "qty": 9,
@@ -1308,7 +1308,7 @@
           "batch": "SNF2606G",
           "expiry": "2028-03",
           "mrp": 865,
-          "lastVerified": "2026-12-18T21:42:23.988Z"
+          "lastVerified": "2026-12-20T06:17:52.334Z"
         },
         "INSGL-GN1": {
           "qty": 6,
@@ -1316,7 +1316,7 @@
           "batch": "BIO2605G",
           "expiry": "2028-02",
           "mrp": 615,
-          "lastVerified": "2026-12-18T21:38:23.988Z"
+          "lastVerified": "2026-12-20T06:13:52.334Z"
         },
         "ATOR10-BR1": {
           "qty": 18,
@@ -1324,7 +1324,7 @@
           "batch": "ZYD2605Z",
           "expiry": "2028-05",
           "mrp": 109,
-          "lastVerified": "2026-12-18T21:32:23.988Z"
+          "lastVerified": "2026-12-20T06:07:52.334Z"
         },
         "ALPZ025-BR1": {
           "qty": 6,
@@ -1332,7 +1332,7 @@
           "batch": "TOR2605A",
           "expiry": "2028-01",
           "mrp": 42,
-          "lastVerified": "2026-12-18T21:35:23.988Z"
+          "lastVerified": "2026-12-20T06:10:52.334Z"
         },
         "CLOP75-BR1": {
           "qty": 15,
@@ -1340,7 +1340,7 @@
           "batch": "SUN2606C",
           "expiry": "2028-06",
           "mrp": 108,
-          "lastVerified": "2026-12-18T21:38:23.988Z"
+          "lastVerified": "2026-12-20T06:13:52.334Z"
         },
         "PCMSYR-BR1": {
           "qty": 10,
@@ -1348,7 +1348,7 @@
           "batch": "GSK2607D",
           "expiry": "2028-04",
           "mrp": 48,
-          "lastVerified": "2026-12-18T21:36:23.988Z"
+          "lastVerified": "2026-12-20T06:11:52.334Z"
         },
         "ONDSYR-BR1": {
           "qty": 8,
@@ -1356,22 +1356,22 @@
           "batch": "CIP2606O",
           "expiry": "2028-03",
           "mrp": 46.5,
-          "lastVerified": "2026-12-18T21:33:23.988Z"
+          "lastVerified": "2026-12-20T06:08:52.334Z"
         }
       }
     },
     {
       "id": "PH-STN-01",
-      "name": "Station Road Janata Pharmacy",
+      "name": "Ballygunge Station Janata Pharmacy",
       "type": "independent",
       "owner": "Harish Agarwal",
-      "licenseNo": "WB-DGP-R-17550",
+      "licenseNo": "WB-KOL-R-17550",
       "pharmacistName": "D. Pharm H. Agarwal",
-      "ward": "Station Belt",
-      "address": "Platform 1 Approach, Durgapur Station",
+      "ward": "Ballygunge",
+      "address": "Ballygunge Station Approach, Kolkata 700019",
       "phone": "+91 94340 12994",
-      "lat": 23.5048,
-      "lng": 87.2918,
+      "lat": 22.5262,
+      "lng": 88.3688,
       "mapX": 48,
       "mapY": 79,
       "hours": "07:00–23:00",
@@ -1401,7 +1401,7 @@
           "batch": "ALX2602F",
           "expiry": "2027-11",
           "mrp": 118.5,
-          "lastVerified": "2026-12-18T20:56:23.988Z"
+          "lastVerified": "2026-12-20T05:31:52.334Z"
         },
         "PCM650-BR1": {
           "qty": 14,
@@ -1409,7 +1409,7 @@
           "batch": "MCL2605P",
           "expiry": "2028-04",
           "mrp": 34,
-          "lastVerified": "2026-12-18T21:08:23.988Z"
+          "lastVerified": "2026-12-20T05:43:52.334Z"
         },
         "CLOP75-BR1": {
           "qty": 4,
@@ -1417,7 +1417,7 @@
           "batch": "SUN2602K",
           "expiry": "2027-12",
           "mrp": 108,
-          "lastVerified": "2026-12-18T21:04:23.988Z"
+          "lastVerified": "2026-12-20T05:39:52.334Z"
         },
         "PCMSYR-BR1": {
           "qty": 5,
@@ -1425,7 +1425,7 @@
           "batch": "GSK2604P",
           "expiry": "2028-01",
           "mrp": 48,
-          "lastVerified": "2026-12-18T20:52:23.988Z"
+          "lastVerified": "2026-12-20T05:27:52.334Z"
         }
       }
     }
@@ -1797,8 +1797,8 @@
         "grandTotal": 140.3
       },
       "status": "active",
-      "createdAt": "2026-12-18T21:40:23.988Z",
-      "expiresAt": "2026-12-18T22:05:23.988Z",
+      "createdAt": "2026-12-20T06:15:52.334Z",
+      "expiresAt": "2026-12-20T06:40:52.334Z",
       "ttlMinutes": 25,
       "coldChainVerified": false,
       "redemption": null
@@ -1817,7 +1817,7 @@
       "patientPhone": "+91 98322 ••••4",
       "requestedQty": 1,
       "status": "waiting",
-      "createdAt": "2026-12-18T20:09:23.988Z",
+      "createdAt": "2026-12-20T04:44:52.334Z",
       "targetWindow": "First restock across Benachity / City Centre",
       "notifiedPharmacyId": null,
       "claimExpiresAt": null
@@ -1833,7 +1833,7 @@
       "patientPhone": "+91 94345 ••••1",
       "requestedQty": 2,
       "status": "waiting",
-      "createdAt": "2026-12-18T21:02:23.988Z",
+      "createdAt": "2026-12-20T05:37:52.334Z",
       "targetWindow": "Morning Shutter Open · 08:30 AM (PMBJP Benachity)",
       "notifiedPharmacyId": "PH-JA-01",
       "claimExpiresAt": null
@@ -1849,7 +1849,7 @@
       "patientPhone": "+91 98001 ••••7",
       "requestedQty": 1,
       "status": "waiting",
-      "createdAt": "2026-12-18T01:44:23.988Z",
+      "createdAt": "2026-12-19T10:19:52.334Z",
       "targetWindow": "28-day chronic cycle · due in 3 days",
       "notifiedPharmacyId": "PH-CC-01",
       "claimExpiresAt": null
@@ -1858,7 +1858,7 @@
   "auditLog": [
     {
       "id": "AUD-SEED-05",
-      "timestamp": "2026-12-18T21:40:23.988Z",
+      "timestamp": "2026-12-20T06:15:52.334Z",
       "severity": "info",
       "category": "hold",
       "actor": "patient",
@@ -1872,7 +1872,7 @@
     },
     {
       "id": "AUD-SEED-04",
-      "timestamp": "2026-12-18T21:16:23.988Z",
+      "timestamp": "2026-12-20T05:51:52.334Z",
       "severity": "warning",
       "category": "mrp_guard",
       "actor": "system",
@@ -1887,7 +1887,7 @@
     },
     {
       "id": "AUD-SEED-03",
-      "timestamp": "2026-12-18T20:40:23.988Z",
+      "timestamp": "2026-12-20T05:15:52.334Z",
       "severity": "success",
       "category": "redemption",
       "actor": "pharmacist:PH-JA-01",
@@ -1901,7 +1901,7 @@
     },
     {
       "id": "AUD-SEED-02",
-      "timestamp": "2026-12-18T19:54:23.988Z",
+      "timestamp": "2026-12-20T04:29:52.334Z",
       "severity": "info",
       "category": "expiry_release",
       "actor": "system",
@@ -1914,7 +1914,7 @@
     },
     {
       "id": "AUD-SEED-01",
-      "timestamp": "2026-12-18T18:39:23.988Z",
+      "timestamp": "2026-12-20T03:14:52.334Z",
       "severity": "success",
       "category": "verification",
       "actor": "pharmacist:PH-CC-01",

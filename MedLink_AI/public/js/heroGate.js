@@ -84,11 +84,11 @@ export const MOCK_PATIENTS = [
 ];
 
 export const MOCK_PHARMACISTS = [
-  { id: 'pharma-1', role: 'pharmacist', name: 'P1 — Jan Aushadhi Kendra (Garia)', phone: '9830144210', pharmacyId: 'PH-JA-01', nodeId: 'P1' },
-  { id: 'pharma-2', role: 'pharmacist', name: 'P2 — Sonarpur Medico (High Stock)', phone: '9830211904', pharmacyId: 'PH-BEN-01', nodeId: 'P2' },
-  { id: 'pharma-3', role: 'pharmacist', name: 'P3 — EM Bypass Care (Aggressive Pricer)', phone: '9831077889', pharmacyId: 'PH-BID-01', nodeId: 'P3' },
-  { id: 'pharma-4', role: 'pharmacist', name: 'P4 — 24×7 Night Relief (Garia)', phone: '9830322450', pharmacyId: 'PH-CC-01', nodeId: 'P4' },
-  { id: 'pharma-5', role: 'pharmacist', name: 'P5 — Corner Drug House (Low Stock)', phone: '9830433560', pharmacyId: 'PH-BEN-02', nodeId: 'P5' },
+  { id: 'pharma-1', role: 'pharmacist', name: 'P1 — Royal Pharmacy (Topsia 1st Ln)', phone: '9830144210', pharmacyId: 'PH-JA-01', nodeId: 'P1' },
+  { id: 'pharma-2', role: 'pharmacist', name: 'P2 — Neezam Medical Hall (G.J. Khan Rd)', phone: '9830211904', pharmacyId: 'PH-BEN-01', nodeId: 'P2' },
+  { id: 'pharma-3', role: 'pharmacist', name: 'P3 — SPCURE Pharmacy (Topsia Rd)', phone: '9831077889', pharmacyId: 'PH-BID-01', nodeId: 'P3' },
+  { id: 'pharma-4', role: 'pharmacist', name: 'P4 — Al-Shifa Blueprint (Topsia Rd)', phone: '9830322450', pharmacyId: 'PH-CC-01', nodeId: 'P4' },
+  { id: 'pharma-5', role: 'pharmacist', name: 'P5 — Aman Blue Print (Uttar Panchanna Gram)', phone: '9830433560', pharmacyId: 'PH-BEN-02', nodeId: 'P5' },
 ];
 
 export const MOCK_RIDERS = [
