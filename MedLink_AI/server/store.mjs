@@ -69,6 +69,11 @@ export async function loadStore() {
       .maybeSingle();
     if (error) throw new Error(`Supabase state read failed: ${error.message}`);
     if (data?.state) {
+      if (data.state?.meta?.locality?.pincode === '713213') {
+        state = createSeedState();
+        await persistSupabase();
+        return state;
+      }
       state = data.state;
       return state;
     }
@@ -81,7 +86,13 @@ export async function loadStore() {
     await createStateTable();
     const result = await pool.query('SELECT state FROM application_state WHERE id = 1');
     if (result.rows.length) {
-      state = result.rows[0].state;
+      const loaded = result.rows[0].state;
+      if (loaded?.meta?.locality?.pincode === '713213') {
+        state = createSeedState();
+        await persistPostgres();
+        return state;
+      }
+      state = loaded;
       return state;
     }
     state = createSeedState();

@@ -19,7 +19,10 @@ export function renderChemistView(state) {
     (t) => (t.notifiedPharmacyIds || []).includes(shop?.id) && !t.pharmacyReplies?.[shop?.id]
   ).length;
 
-  const activeHolds = (state.data.holds || []).filter((h) => h.status === 'active');
+  const isPharmacistLocked = state.authUser?.role === 'pharmacist' && Boolean(state.authUser?.pharmacyId);
+  const activeHolds = (state.data.holds || []).filter(
+    (h) => h.status === 'active' && (!isPharmacistLocked || h.pharmacyId === shop?.id)
+  );
 
   return `
     <div class="stack">
@@ -28,15 +31,25 @@ export function renderChemistView(state) {
         <div class="card-body row-between" style="gap:14px;">
           <div class="row" style="gap:12px;">
             <div>
-              <label class="field-label" style="margin-bottom:3px;">Acting Pharmacy (Switch shop to manage its tickets &amp; stock)</label>
-              <select class="select" id="acting-pharmacy-select" style="min-width:290px;font-weight:600;">
-                ${pharmacies
-                  .map(
-                    (p) =>
-                      `<option value="${p.id}" ${p.id === shop?.id ? 'selected' : ''}>${esc(p.name)} — ${esc(p.ward)} (${p.type === 'jan_aushadhi' ? 'Jan Aushadhi' : p.is24x7 ? '24×7' : 'Independent'})</option>`
-                  )
-                  .join('')}
-              </select>
+              ${
+                isPharmacistLocked
+                  ? `
+                <div class="field-label" style="margin-bottom:3px;">Verified Pharmacy Counter (${esc(state.authUser?.nodeId || shop?.id || '')})</div>
+                <div style="font-size:15.5px;font-weight:800;color:var(--text);">${esc(shop?.name || 'Pharmacy')}</div>
+                <div style="font-size:12px;color:var(--text-muted);">${esc(shop?.address || shop?.ward || '')}</div>
+              `
+                  : `
+                <label class="field-label" style="margin-bottom:3px;">Acting Pharmacy (Switch shop to manage its tickets &amp; stock)</label>
+                <select class="select" id="acting-pharmacy-select" style="min-width:290px;font-weight:600;">
+                  ${pharmacies
+                    .map(
+                      (p) =>
+                        `<option value="${p.id}" ${p.id === shop?.id ? 'selected' : ''}>${esc(p.name)} — ${esc(p.ward)} (${p.type === 'jan_aushadhi' ? 'Jan Aushadhi' : p.is24x7 ? '24×7' : 'Independent'})</option>`
+                    )
+                    .join('')}
+                </select>
+              `
+              }
             </div>
             ${
               shop
@@ -77,7 +90,9 @@ export function renderChemistView(state) {
 }
 
 function renderTicketsTab(state, shop, tickets) {
-  const pings = state.data.pings || [];
+  const isPharmacistLocked = state.authUser?.role === 'pharmacist' && Boolean(state.authUser?.pharmacyId);
+  const allPings = state.data.pings || [];
+  const pings = isPharmacistLocked ? allPings.filter((p) => p.pharmacyId === shop?.id) : allPings;
   const pendingPings = pings.filter((p) => p.status === 'pending');
 
   return `
