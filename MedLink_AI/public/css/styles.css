@@ -111,8 +111,7 @@ h1, h2, h3, h4 {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: color-mix(in srgb, var(--bg-elevated) 92%, transparent);
-  backdrop-filter: blur(12px);
+  background: var(--bg-elevated);
   border-bottom: 1px solid var(--border);
 }
 
@@ -1264,10 +1263,7 @@ html[data-mode="emergency"] .patient-portal-beams {
   opacity: 0.34;
 }
 .patient-portal-beams .beams-svg {
-  position: absolute;
-  top: 0;
-  left: 0;
-  opacity: 0.92;
+  display: none;
 }
 .topbar, .main-container, .context-banner {
   position: relative;
@@ -1278,8 +1274,7 @@ html[data-mode="emergency"] .patient-portal-beams {
 }
 html[data-mode="day"] .card,
 html[data-mode="day"] .entry-card {
-  background: rgba(255, 255, 255, 0.88);
-  backdrop-filter: blur(12px);
+  background: #ffffff;
   border-color: rgba(226, 232, 240, 0.95);
   box-shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.08);
 }

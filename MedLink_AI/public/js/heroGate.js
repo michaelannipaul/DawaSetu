@@ -175,11 +175,11 @@ const HERO_CSS = `
 .rch,.rch *{box-sizing:border-box}
 .rch{position:relative;width:100%;min-height:100vh;height:100vh;overflow:hidden;background:var(--base);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .rch .bg{position:absolute;inset:0;overflow:hidden;background:var(--base)}
-.rch .bg i{position:absolute;border-radius:50%;filter:blur(80px);opacity:.18;will-change:transform}
-.rch .b1{left:-14%;top:48%;width:58%;height:84%;background:var(--c1);animation:rch-d1 24s ease-in-out infinite alternate}
-.rch .b2{left:24%;top:58%;width:54%;height:76%;background:var(--c2);animation:rch-d2 28s ease-in-out infinite alternate}
-.rch .b3{right:-16%;top:42%;width:56%;height:88%;background:var(--c3);animation:rch-d3 26s ease-in-out infinite alternate}
-.rch .b4{left:52%;top:52%;width:26%;height:36%;background:var(--c4);animation:rch-d2 20s ease-in-out infinite alternate-reverse}
+.rch .bg i{position:absolute;border-radius:50%;opacity:.26;will-change:transform}
+.rch .b1{left:-14%;top:48%;width:58%;height:84%;background:radial-gradient(circle,var(--c1) 0%,transparent 70%);animation:rch-d1 24s ease-in-out infinite alternate}
+.rch .b2{left:24%;top:58%;width:54%;height:76%;background:radial-gradient(circle,var(--c2) 0%,transparent 70%);animation:rch-d2 28s ease-in-out infinite alternate}
+.rch .b3{right:-16%;top:42%;width:56%;height:88%;background:radial-gradient(circle,var(--c3) 0%,transparent 70%);animation:rch-d3 26s ease-in-out infinite alternate}
+.rch .b4{left:52%;top:52%;width:26%;height:36%;background:radial-gradient(circle,var(--c4) 0%,transparent 70%);animation:rch-d2 20s ease-in-out infinite alternate-reverse}
 .rch .dome{position:absolute;left:-28%;right:-28%;top:-52%;height:112%;border-radius:50%;background:radial-gradient(closest-side,#fff 64%,rgba(255,255,255,.86) 78%,rgba(255,255,255,0) 100%)}
 @keyframes rch-d1{to{transform:translate(9%,-7%) scale(1.08)}}
 @keyframes rch-d2{to{transform:translate(-8%,-5%) scale(1.1)}}
@@ -189,7 +189,7 @@ const HERO_CSS = `
 .rch .nav .in{max-width:1280px;height:100%;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .rch .brand{display:inline-flex;align-items:center;gap:9px;font-size:20px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
 .rch .acts{display:flex;align-items:center;gap:8px}
-.rch .hbtn{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:38px;padding:0 15px;border-radius:10px;border:1px solid rgba(15,23,42,.12);background:rgba(255,255,255,.82);backdrop-filter:blur(10px);color:var(--ink);font-size:13.5px;font-weight:600;cursor:pointer;transition:all .2s}
+.rch .hbtn{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:38px;padding:0 15px;border-radius:10px;border:1px solid rgba(15,23,42,.12);background:rgba(255,255,255,.94);color:var(--ink);font-size:13.5px;font-weight:600;cursor:pointer;transition:background .2s,transform .2s}
 .rch .hbtn:hover{background:#fff}
 .rch .hbtn.pri{border-color:transparent;background:var(--route);color:#fff;box-shadow:0 10px 24px -10px rgba(var(--ac),.75)}
 .rch .hbtn.pri:hover{background:var(--route2);transform:translateY(-1px)}
@@ -240,7 +240,7 @@ const HERO_CSS = `
 .floo-signin.is-light{background:#f4f8f5;color:#0f172a}
 .floo-signin .glow{position:absolute;inset:-20%;background:radial-gradient(circle at 50% 48%,rgba(2,238,255,.14),rgba(15,118,110,.18) 28%,rgba(7,9,15,0) 64%);transform:translate3d(var(--tx),var(--ty),0);pointer-events:none}
 .floo-signin.is-light .glow{background:radial-gradient(circle at 50% 48%,rgba(20,184,166,.16),rgba(15,118,110,.1) 32%,rgba(244,248,245,0) 68%)}
-.floo-signin .rings{position:absolute;left:50%;top:50%;width:1800px;height:1800px;margin:-900px 0 0 -900px;transform:translate3d(calc(var(--tx) * 1.4),calc(var(--ty) * 1.4),0);pointer-events:none}
+.floo-signin .rings{position:absolute;left:50%;top:50%;width:1200px;height:1200px;margin:-600px 0 0 -600px;pointer-events:none}
 .floo-signin .rings .base{fill:none;stroke:rgba(148,163,184,.08);stroke-width:1}
 .floo-signin.is-light .rings .base{stroke:rgba(15,23,42,.08)}
 .floo-signin .rings .arc{fill:none;stroke:url(#floo-arc-gradient);stroke-width:1.6;stroke-linecap:round;transform-origin:1000px 1000px;animation:floo-orbit var(--duration,45s) linear infinite}
@@ -259,7 +259,7 @@ const HERO_CSS = `
 .floo-signin.is-light h1{color:#0f172a}
 .floo-signin .sub{margin:6px 0 20px;text-align:center;font-size:13.5px;color:#94a3b8}
 .floo-signin.is-light .sub{color:#475569}
-.floo-signin .field{display:flex;align-items:center;gap:10px;height:46px;padding:0 14px;margin-bottom:11px;border-radius:12px;border:1px solid rgba(148,163,184,.18);background:rgba(15,23,42,.72);backdrop-filter:blur(12px);color:#cbd5e1}
+.floo-signin .field{display:flex;align-items:center;gap:10px;height:46px;padding:0 14px;margin-bottom:11px;border-radius:12px;border:1px solid rgba(148,163,184,.22);background:rgba(15,23,42,.92);color:#cbd5e1}
 .floo-signin.is-light .field{border-color:#cbd5e1;background:rgba(255,255,255,.9);color:#0f172a;box-shadow:0 4px 14px -4px rgba(15,23,42,.06)}
 .floo-signin .field:focus-within{border-color:#2dd4bf;box-shadow:0 0 0 3px rgba(45,212,191,.15)}
 .floo-signin.is-light .field:focus-within{border-color:#0f766e;box-shadow:0 0 0 3px rgba(15,118,110,.14)}
@@ -546,21 +546,7 @@ export function renderHeroGate(container, state, onAuthenticated) {
     modal.style.display = 'flex';
   }
 
-  // Subtle pointer parallax on the orbital portal (desktop only to prevent mobile flicker)
-  if (window.innerWidth > 768) {
-    let px = 0, py = 0, tx = 0, ty = 0;
-    pointerMoveHandler = (e) => {
-      tx = (e.clientX / window.innerWidth) * 2 - 1;
-      ty = (e.clientY / window.innerHeight) * 2 - 1;
-      px += (tx - px) * 0.12;
-      py += (ty - py) * 0.12;
-      if (modal) {
-        modal.style.setProperty('--tx', `${px * -14}px`);
-        modal.style.setProperty('--ty', `${py * -10}px`);
-      }
-    };
-    window.addEventListener('pointermove', pointerMoveHandler);
-  }
+  // Static orbital rings on login to avoid GPU layer flicker on desktop & mobile
 
   document.getElementById('hero-open-login')?.addEventListener('click', () => openModal('patient'));
   document.getElementById('hero-cta-patient')?.addEventListener('click', () => openModal('patient'));
@@ -614,7 +600,7 @@ function startCrowdCanvas(root) {
   const isMobile = window.innerWidth <= 768;
   const fx = $('.fx');
   const g = fx.getContext('2d');
-  const dpr = isMobile ? 1 : Math.min(devicePixelRatio || 1, 2);
+  const dpr = 1;
   let W = root.clientWidth || window.innerWidth;
   let H = root.clientHeight || window.innerHeight;
   const size = () => {
@@ -636,10 +622,7 @@ function startCrowdCanvas(root) {
 
   const crowd = $('.crowd');
   const P = [];
-  const fade = (p) =>
-    isMobile
-      ? `contrast(${(0.55 + 0.35 * p.depth).toFixed(2)})`
-      : `blur(${Math.max(0, (74 - p.t) * 0.045).toFixed(2)}px) contrast(${(0.36 + 0.3 * p.depth).toFixed(2)}) brightness(${(1 / (0.68 + 0.15 * p.depth)).toFixed(2)})`;
+  const fade = (p) => `contrast(${(0.55 + 0.35 * p.depth).toFixed(2)})`;
 
   function place(p, anywhere) {
     p.t = 31 + rnd() * 54;
@@ -663,7 +646,7 @@ function startCrowdCanvas(root) {
     p.img.style.transform = `scaleX(${p.dir})`;
   }
 
-  const peepCount = isMobile ? 10 : 38;
+  const peepCount = isMobile ? 10 : 20;
   for (let i = 0; i < peepCount; i++) {
     const el = document.createElement('div');
     el.innerHTML =
