@@ -1365,12 +1365,29 @@ html[data-mode="day"] .entry-heading p {
 @media (max-width: 680px) {
   body { font-size: 15px; }
   .brand-sub { display: none; }
+  .topbar-inner { padding: 8px 12px; gap: 8px; }
+  .topbar-controls {
+    width: 100%;
+    flex-wrap: wrap;
+    overflow-x: visible;
+    justify-content: space-between;
+    gap: 6px;
+    padding-bottom: 0;
+  }
+  #btn-sign-out { margin-left: auto; }
+  #acting-pharmacy-select { min-width: 0 !important; width: 100% !important; max-width: 100%; }
+  .row-between { flex-wrap: wrap; gap: 10px; }
   .btn, .mode-btn { min-height: 40px; }
   .input, .select { min-height: 44px; font-size: 15px; }
   .card { padding: 14px; border-radius: 14px; }
-  .entry-heading h1 { font-size: 26px; line-height: 1.2; }
-  .entry-heading p { font-size: 14px; line-height: 1.55; }
+  .card-header { padding: 12px 14px; }
+  .card-body { padding: 14px; }
+  .entry-card { padding: 16px; border-radius: 16px; }
+  .entry-heading h1 { font-size: 24px; line-height: 1.22; }
+  .entry-heading p { font-size: 13.5px; line-height: 1.5; }
+  .med-row { grid-template-columns: minmax(0, 1fr) 72px 38px; gap: 6px; }
   .delivery-map-sticky { height: 320px !important; min-height: 280px !important; }
+  .delivery-map-legend { font-size: 10px; gap: 6px; padding: 5px 8px; }
   .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 }
 @media (max-width: 1060px) {
